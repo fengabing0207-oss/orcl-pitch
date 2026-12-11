@@ -5,7 +5,7 @@ title: "HUM — Humana Inc. — Long"
 <div class="hdr"><span class="tk">Humana Inc. (NYSE: HUM)</span><span class="call long">LONG · 12-MONTH TARGET $495 · +17% TOTAL RETURN</span></div>
 <div class="meta">Price $425.25 (close 2026-12-10) · Market cap ≈ $51.8B · Dividend $3.54 (next 12m) · Horizon 12 months: value at end-2027 on FY28 adj. EPS · Report date 2026-12-11 · Analyst: Yixin Feng</div>
 
-<div class="box">**Thesis in one line.** The stock does not need Humana to hit its plan: at a conservative **12x** end-2027 P/E, a 10% 12-month total return needs FY28 adj. EPS of only **$38.69**, which means a 2028 individual Medicare Advantage (MA) margin of about **2.57%** against the company's reaffirmed **3%+** target and $42 EPS floor. Put the other way, on our Base EPS of $38.11 (a 50bp margin miss) the 10% hurdle needs only **12.2x**, a third below HUM's own 5-year average forward multiple (18.3x). We are Long because both a margin shortfall **and** a deep, lasting policy discount have to happen together for the stock to fall short.</div>
+<div class="box">**Thesis.** Humana reaffirmed a FY28 adj. EPS floor of **$42** and a **3%+** individual Medicare Advantage (MA) margin on 12/10, after disclosing that its new-member cohort is diluting 2026 margins. We haircut that to **$38.11** (a 2.5% margin, our scenario). **Our $495 target assumes 13x on $38.11 of FY28 EPS; at 12x the same earnings deliver ~8%.** A 10% total return at 12x requires FY28 EPS of **$38.69**, i.e. a **2.57%** individual-MA margin, 43bp below plan. The Long holds if 2028 margin lands at or above ~2.5% **and** the end-2027 multiple is at least ~12–13x; it fails if either the margin or the multiple breaks, as the grid in section 4 shows.</div>
 
 ### 1. How Humana makes money
 Humana is the second-largest MA insurer. Individual MA had 6.46M members at 9/30/26 and Q3-26 premiums of $28.6B, which is $1,477 per member per month (PMPM). It is most of the earnings. Profit = government premium (benchmark rate × member risk score, plus a Star-rating bonus) − medical cost. The other segments are group MA, Medicaid, Part D and CenterWell (primary care, pharmacy, home health). On our FY28 scenario (6.5M members × 12 × $1,578 PMPM ≈ **$123B** of individual-MA revenue), **each 100bp of individual-MA margin ≈ $7.78 of EPS**, so margin is the variable that matters.
@@ -18,13 +18,13 @@ Humana is the second-largest MA insurer. Individual MA had 6.46M members at 9/30
 | **Price-implied** (12x, 10% total return) | | **$38.69** → individual-MA margin ≈ **2.57%** | Our model; 15% return needs $40.46 → ≈ 2.80% |
 | **Our Base** | | **$38.11** → margin 2.5% (−50bp vs target) | Scenario, not guidance |
 
-Today the stock trades at **11.3x pre-update FY28 consensus**. That is a two-year-forward multiple. By end-2027, FY28 becomes the next year, and the same EPS normally earns a one-year-forward multiple. Our variant view is narrow and testable: **the price discounts either a 2028 margin below ~2.6% or a permanent discount of more than a third to HUM's own multiple history. We think both together are unlikely.**
+Today the stock trades at **11.3x pre-update FY28 consensus**, a two-year-forward multiple. By end-2027, FY28 becomes the next year. **Our variant view:** FY28 individual-MA margin of ~2.5% or better is more likely than the price assumes. Three things support it: management repeated its targets after disclosing the cohort dilution, 2027 bids were priced for margin, and the Stars baseline is already published. It is a view on margin, tested each quarter through 2027 (section 5), not a claim that the market is mispricing a known number.
 
 ### 3. Evidence (each item verifiable from a primary or dated source)
 1. **The plan was reaffirmed after the bad news was known.** On 12/10 management set FY27 EPS ≥ $20 and FY28 ≥ $42 and kept the 3%+ individual-MA margin goal. It did so while disclosing on p.21 that the ~25% new-member cohort "averages down" 2026 PMPM margin and that improvement is "delayed". The $42 also excludes the BY2028 Stars outperformance, which management calls one-time.
-2. **2027 revenue is better than feared.** CMS finalized a **+2.48%** net 2027 MA rate (+4.98% including risk-score trend), against a **+0.09%** Advance Notice (CMS, 4/6/26). Humana's 2027 bids were priced for margin.
+2. **The 2027 rate environment improved.** CMS finalized an industry-average **+2.48%** net 2027 MA payment change (+4.98% including risk-score trend), against **+0.09%** in the Advance Notice ([CMS fact sheet, 4/6/26](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-rate-announcement)). This is an industry estimate, not a Humana-specific rate, and the upward revision for 2027 does not imply one for 2028. Humana says its 2027 bids were priced for margin.
 3. **Stars baseline is published, not assumed.** Humana's BY2028 Star rating is 4.17, and 95% of members are in ≥4-star plans, up from 20% (Investor Update). This drives the bonus revenue that funds benefits and margin in 2028.
-4. **The counter-evidence is real and in the numbers.** The Q3-26 benefit ratio was 93.9%, **+280bp y/y**. This is the main reason we haircut the target by 50bp rather than take the $42.
+4. **The counter-evidence is real.** Humana's disclosed Q3-26 benefit ratio was 93.9%, **+280bp y/y**. It is why we do not take the $42 at face value. Our −50bp is a scenario for individual-MA margin and is not calculated from the 280bp.
 
 ### 4. Valuation: Bear / Base / Bull (value at end-2027 on FY28 EPS; total return incl. $3.54 dividend)
 | Scenario | 2028 indiv. MA margin | FY28 EPS | P/E | Value | 12m total return |
@@ -34,7 +34,7 @@ Today the stock trades at **11.3x pre-update FY28 consensus**. That is a two-yea
 | Bull: target met, part of Stars upside kept | 3.0%+ | $44.00 | 14x | $616 | **+46%** |
 | Weighted (25/50/25, assumed weights, not probabilities) | | | | $478 | +13% |
 
-Why 13x in the Base: it is ~29% below HUM's 5-year average non-GAAP forward P/E (18.3x) and below the sector median (16.5x), both on the same forward-earnings basis (Seeking Alpha, 3/27/26 snapshot). That discount reflects Medicare policy risk. **The call does not rest on the multiple.** Sensitivity of 12-month total return:
+**Why 13x is a judgment, not a measured fair value.** As a dated reference only, a Seeking Alpha snapshot on 3/27/26 showed HUM's 5-year average non-GAAP forward P/E at 18.3x and a sector median of 16.5x. We could not independently reproduce these figures. We chose 13x, well below both, to reflect Medicare policy risk. Because the result depends on this choice, we show the full grid. Sensitivity of 12-month total return:
 
 | 2028 indiv. MA margin \\ end-2027 P/E | 11x | 12x | 13x | 14x |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Why 13x in the Base: it is ~29% below HUM's 5-year average non-GAAP forward P/E 
 | 2.75% (EPS $40.05) | +4% | +14% | +23% | +33% |
 | 3.0% (EPS $42.00, company) | +9% | +19% | +29% | +39% |
 
-Read across the table: to lose money at 12x, 2028 margin must fall below ~2.1%, about 90bp short of plan. The Bear case (−28%) needs both a ~150bp miss and a 10x multiple.
+Read across the table. At 12x, our Base returns ~8%, below a 10% hurdle. At 11x it is ~0%. At 12x, returns turn negative below ~2.1% margin. EPS cuts alone (e.g. 2.0% margin) fail at 12x even if the multiple holds. The Bear case (−28%) combines a ~150bp miss with 10x.
 
 ### 5. Catalysts (12–18 months) and what would prove us wrong
 | When | Event | Supports the thesis if… | Kill / downgrade if… |
@@ -58,4 +58,4 @@ Read across the table: to lose money at 12x, 2028 margin must fall below ~2.1%, 
 
 **Risks beyond the catalysts:** MA risk-adjustment model changes, which CMS deferred for 2027 and which could return for 2028; Stars litigation or methodology changes; Medicaid and CenterWell shortfalls (these sit outside our margin bridge and are held at plan).
 
-<div class="src">Sources: Humana Investor Update 2026-12-10 (humana.gcs-web.com; footer pages 21, 37, 45); Humana Q3-26 Form 8-K and exhibit 99.2 "Premiums and Services Revenue Detail" (sec.gov); CMS press release and fact sheet, "2027 Medicare Advantage and Part D Rate Announcement", 2026-04-06 (cms.gov); TIKR, "Humana Soars 5% as BofA Says 2028 Outlook Could Rise…", 2026-12-03 (pre-update consensus); Seeking Alpha HUM valuation page (snapshot 2026-03-27); Yahoo Finance closing prices. Model: draft/report/HUM/HUM_model.xlsx (65 formulas; inputs in blue with sources). Appendix (repo, not part of this report): Nasdaq-100 quantimental screen and backtest (screen/RESULTS_round2.md); ThesisBoard pre-commitment record (draft/onepagers/thesisboard_precommit.md). Student research prepared for a job application; not investment advice.</div>
+<div class="src">Sources: [Humana Investor Update, 2026-12-10](https://humana.gcs-web.com/static-files/8bfd75f5-739b-4986-88c0-2658607859d5) (footer pp. 21, 37, 45); Humana Q3-26 Form 8-K and exhibit 99.2 "Premiums and Services Revenue Detail" ([SEC EDGAR, CIK 49071](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049071&type=8-K)); [CMS, 2027 MA and Part D Rate Announcement fact sheet, 2026-04-06](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-rate-announcement); [TIKR, 2026-12-03](https://www.tikr.com/blog/humana-soars-5-as-bofa-says-2028-outlook-could-rise-ahead-of-investor-update) (pre-update consensus and BofA estimate); [Seeking Alpha HUM valuation page](https://seekingalpha.com/symbol/HUM/valuation/metrics) (snapshot 2026-03-27, reference only); Yahoo Finance closing prices. Model: draft/report/HUM/HUM_model.xlsx (inputs in blue with sources; all outputs are formulas). Appendix (repo, not part of this report): Nasdaq-100 quantimental screen and backtest (screen/RESULTS_round2.md); ThesisBoard pre-commitment record (draft/onepagers/thesisboard_precommit.md). Student research prepared for a job application; not investment advice.</div>
