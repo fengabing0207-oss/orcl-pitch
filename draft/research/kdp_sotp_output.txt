@@ -1,0 +1,25 @@
+LTM segment adjusted OI ($M):
+  USRB              3,338
+  US Coffee         1,141
+  International       565
+  Corporate          -767
+  JDE (implied)     1,622   (pro forma, residual)
+
+Beverage EBITDA cross-checks: roll-forward 3,630; bottom-up 3,728  ($M)
+  Bev 3,500 / Coffee 3,223: debt capacity at targets 24.3-27.7B vs net debt 26.0B
+  Bev 3,600 / Coffee 3,123: debt capacity at targets 24.3-27.7B vs net debt 26.0B
+  Bev 3,700 / Coffee 3,023: debt capacity at targets 24.3-27.6B vs net debt 26.0B
+  Bev 3,800 / Coffee 2,923: debt capacity at targets 24.3-27.6B vs net debt 26.0B
+
+Equity 47.24B + net debt 26.10B + preferred 4.50B + NCI 4.21B = EV 82.04B = 12.2x clean LTM EBITDA
+
+Implied Coffee EV / Coffee EBITDA (after $200M standalone cost), by Beverage EBITDA x multiple
+Bev EBITDA   13x     14x     15x     16x     17x
+    3,500    12.1x   10.9x    9.8x    8.6x    7.5x
+    3,600    12.1x   10.8x    9.6x    8.4x    7.1x
+    3,700    12.0x   10.7x    9.4x    8.1x    6.8x
+
+15% total return needs exit EV 87.8B (+5.8B)
+  Bev 3,500: Coffee multiple needed at Bev 13x/15x/17x =  14.0x /  11.7x /   9.4x
+  Bev 3,600: Coffee multiple needed at Bev 13x/15x/17x =  14.0x /  11.6x /   9.1x
+  Bev 3,700: Coffee multiple needed at Bev 13x/15x/17x =  14.1x /  11.4x /   8.8x
