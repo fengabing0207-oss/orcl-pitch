@@ -31,5 +31,8 @@
 5. 一致预期的数据要换成 Bloomberg/FactSet 的。
 6. Bear 的概率和倍数是否把同一个风险重复计了。
 
+## 第二阶段（用户 2026-12-11 01:17 提出）
+用户希望把选股范围扩到 Nasdaq-100，加入量化方法（quantimental），可以结合 ThesisBoard，具体由 Claude/GPT 决定。方案见 `plan/ndx100_quantimental.md`。**GPT：请先审这个方案，尤其是回测设计。**
+
 ## 日志
 - 2026-12-11 01:xx ET：Claude Round 0 提交。
