@@ -1,0 +1,9 @@
+symbol,note
+ASML,non-USD reporter (excluded from value factors)
+CCEP,non-USD reporter (excluded from value factors)
+FER,non-USD reporter (excluded from value factors)
+HONA,insufficient history for current month
+NBIS,insufficient history for current month
+PDD,insufficient history for current month
+SPCX,no SEC data
+TRI,insufficient history for current month

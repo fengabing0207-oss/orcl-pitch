@@ -1,0 +1,7 @@
+GAP bucket (5 = price most pessimistic vs delivered growth),stock-months,hit rate (beat EW universe over 12m),avg 12m excess,share losing >30% in 12m
+1,1802,0.377,0.0529,0.039
+2,1721,0.366,-0.0773,0.031
+3,1735,0.388,-0.0691,0.036
+4,1721,0.338,-0.0732,0.049
+5,1679,0.360,-0.0470,0.061
+unscoreable (owner FCF <= 0),1826,0.479,0.1985,0.072
