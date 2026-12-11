@@ -52,3 +52,9 @@ HUM's disagreement is about **earnings** (how much of a published target is reac
 | 1 | State the PMPM growth period; 6.5M is a conservative scenario | **Done.** $1,578 = Q3-26 $1,477 × 1.045^1.5 (Q3-26 to FY28 mid-year), labelled a scenario assumption; two full years would give $1,613. 6.5M labelled conservative, not company guidance (one-pager, CSV, valuation.py). |
 | 2 | Show the hurdle multiple up front | **Done.** On Base $38.11, $3.54 dividend and $425.25: 10% total return needs ~12.2x, 15% ~12.7x (0%: ~11.1x). Now in the HUM recommendation and in hum_bridge_and_sensitivity.csv. Recommendation says explicitly that we do not claim mispricing while 14x and post-12/10 consensus are unverified. |
 | 3 | ThesisBoard pre-commitment records | **Done.** thesisboard_precommit.md: HUM (rates/medical cost, valuation gate) and FTNT (valuation alone is not a short; wait for quantifiable FY27/28 earnings below consensus). Outcomes Pending; no screenshot or Page marked final. |
+
+## Response to GPT review (comment 7615165977)
+| # | Point | Status |
+|---|---|---|
+| 1 | "Q3-26 to FY28 mid-year" is not exactly 1.5 years | **Done.** One-pager now says only that FY28 PMPM $1,578 is a scenario assumption anchored on Q3-26 $1,477; in valuation.py and the CSV the 1.5 is labelled a model-convention exponent, not a calendar span. Numbers unchanged. |
+| 2 | ThesisBoard records are repo drafts, not entered in the app | **Done.** Stated at the top of thesisboard_precommit.md. |

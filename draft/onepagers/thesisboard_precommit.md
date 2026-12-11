@@ -1,6 +1,6 @@
 # ThesisBoard pre-commitment records (research drafts, 2026-12-11)
 
-Written before any outcome is known. Outcomes stay **Pending**. These are research records, not final calls; no screenshot or Page is final.
+Repo record drafts, not yet entered into the ThesisBoard app. Written before any outcome is known. Outcomes stay **Pending**. These are research records, not final calls; no screenshot or Page is final.
 
 ## HUM: Conditional Long (research draft)
 - **Date / price:** 2026-12-11, reference close $425.25 (2026-12-10).

@@ -34,7 +34,7 @@ HUM_TAX = 0.23              # our assumption for adjusted effective tax rate
 MA_MEMBERS_2028_M = 6.5     # assumption: roughly flat (2027 bids priced for margin)
 PMPM_Q3_2026 = 1477.0
 PMPM_GROWTH = 0.045         # assumption: ~4.5%/yr benchmark + risk-score growth
-YEARS_TO_2028_MID = 1.5     # Q3-26 to mid-2028
+YEARS_TO_2028_MID = 1.5     # model convention for the growth exponent, not the actual calendar span
 pmpm_2028 = PMPM_Q3_2026 * (1 + PMPM_GROWTH) ** YEARS_TO_2028_MID
 HUM_MA_REV_2028_B = MA_MEMBERS_2028_M * 12 * pmpm_2028 / 1000
 
@@ -134,7 +134,7 @@ with open(os.path.join(HERE, "hum_bridge_and_sensitivity.csv"), "w", newline="")
     writer.writerow([])
     writer.writerow(["FY28 individual-MA revenue ($B)", round(HUM_MA_REV_2028_B, 1),
                      f"{MA_MEMBERS_2028_M}M members (conservative scenario, not company guidance) x 12 x FY28 PMPM ${pmpm_2028:,.0f} "
-                     f"(scenario assumption: Q3-26 $1,477 grown {PMPM_GROWTH:.1%}/yr for {YEARS_TO_2028_MID} yrs, Q3-26 to FY28 mid-year; "
+                     f"(FY28 scenario assumption anchored on Q3-26 $1,477: {PMPM_GROWTH:.1%}/yr with a {YEARS_TO_2028_MID}-yr model-convention exponent, not a calendar span; "
                      f"two full years would give ${PMPM_Q3_2026 * (1 + PMPM_GROWTH) ** 2:,.0f})"])
     writer.writerow(["EPS per 100bp of individual-MA margin", round(eps_per_100bp, 2),
                      f"x (1-{HUM_TAX}) / {HUM_SHARES_M}M shares"])

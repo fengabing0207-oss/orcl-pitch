@@ -8,7 +8,7 @@ title: "HUM — Humana Inc."
 **Recommendation.** Conditional Long. On 12/10 management set FY27 adj. EPS **≥ $20** and FY28 **≥ $42** (excl. BY2028 Stars outperformance). **Hurdle:** on our scenario Base FY28 EPS of ~$38 (target less 50bp MA margin), a 10% total return needs **~12.2x** end-2027 P/E; 15% needs **~12.7x**. At 14x Base returns +26%, at 12x +8%. **Unproven:** the 14x and post-12/10 consensus (so no claim the market is mispricing HUM), and the 2027 cost trend of the ~25% new-member cohort. Weighted +20% uses assumed 25/50/25 weights.
 
 ### 1. How Humana makes money
-Insurance: individual Medicare Advantage (6,456.9k members at 9/30/26; Q3-26 premiums $28.6B, PMPM $1,477), group MA, Medicaid, Part D. CenterWell: primary care, pharmacy, home health. Profit = premiums (incl. Star-rating bonus) − medical cost. **FY28 individual-MA revenue ≈ $123B** (scenario: 6.5M members, conservative, not guidance × 12 × FY28 PMPM $1,578 = $1,477 + 4.5%/yr × 1.5 yrs), so **100bp of margin ≈ $7.8 EPS** (range $7.3–8.2 for $115–130B).
+Insurance: individual Medicare Advantage (6,456.9k members at 9/30/26; Q3-26 premiums $28.6B, PMPM $1,477), group MA, Medicaid, Part D. CenterWell: primary care, pharmacy, home health. Profit = premiums (incl. Star-rating bonus) − medical cost. **FY28 individual-MA revenue ≈ $123B** (scenario: 6.5M members, conservative, not guidance × 12 × FY28 PMPM $1,578, a scenario assumption anchored on Q3-26 $1,477), so **100bp of margin ≈ $7.8 EPS** (range $7.3–8.2 for $115–130B).
 
 ### 2. What the market is betting on (12 months, 10% total return net of $3.54 dividend)
 | | FY27 | FY28 | Source |
