@@ -1,10 +1,10 @@
-# Candidate ranking (Round 5) — as of 2026-12-10 close
+# Candidate ranking (Round 6) — as of 2026-12-10 close
 
-**Bottom line: the evidence supports one actionable idea, HUM (Long, moderate conviction).** The second document, FTNT, is a research-only counter-example, **not a second trade**. GILD and CSX: Pass.
+**Bottom line: one first candidate, HUM, as a Conditional Long research draft. It is not yet an independently verified, executable recommendation:** the 14x multiple and the 2027 cost trend still need support. The second document, FTNT, is a Watch / counter-example, **not a second trade**. GILD and CSX: Pass.
 
 | Rank | Ticker | Call | Weighted 12m total return* | Bull / Bear | Variant in one line | Dated test |
 |---|---|---|---|---|---|---|
-| 1 | **HUM** | **Long, moderate conviction** | **+17%** | +56% / −40% | Management set FY28 ≥ $42 (excl. Stars outperformance) on 12/10; the stock didn't move. At 14x the price implies ~$33 (~80% of target); our bridge says ~$38 (~90%) | 2028 Advance Notice (late Jan–Feb 2027); Q4 + detailed 2027 guide (Feb 2027) |
+| 1 | **HUM** | **Conditional Long (research draft)** | **+20%** | +56% / −28% (stress −40%) | Company FY28 target ≥ $42 (excl. Stars outperformance); at 14x and a 10% total-return hurdle the price implies ~$33 (~79% of target); our scenario Base is ~$38 (target less 50bp MA margin). Depends on the multiple: +8% at 12x | 2028 Advance Notice (late Jan–Feb 2027); Q4 + detailed 2027 guide (Feb 2027) |
 | 2 | **FTNT** | **Watch / research only** | −16% (price) | +13% / −43% | The downside is mostly multiple compression; no evidence yet that EPS/FCF fall below consensus | FY27 guide (~3 Feb 2027) |
 | 3 | GILD | Watch / Pass | −5% | +19% / −33% | No variant: growth already priced | FY27 guide (Feb 2027) |
 | 4 | CSX | Pass | −2% | +29% / −33% | No variant: ~half of Q3 growth was fuel | FY27 guide (Jan 2027) |
@@ -19,7 +19,7 @@
 HUM's disagreement is about **earnings** (how much of a published target is reached), backed by published inputs (Star ratings, 2027 bids priced for margin). FTNT's is about the **multiple**: at today's multiple even our Bear EPS loses only 10%. Our rule is to stop when the disagreement reduces to the multiple. HUM passes it; FTNT fails it.
 
 ## Weakest assumption of each
-- **HUM:** (1) that the 2027 cost trend of the ~25% new-member cohort normalises, so a ≥2.5% individual-MA margin is reachable in 2028; (2) that 14x holds while policy risk persists. At 12x our Base returns only +8% (grid in the one-pager).
+- **HUM:** (1) that the 14x multiple holds (support so far: below HMO industry ~16x and HUM's ~16.5x 5-yr average forward P/E, both secondary sources); at 12x our Base returns only +8%; (2) that the 2027 cost trend of the ~25% new-member cohort allows a ≥2.5% individual-MA margin in 2028.
 - **FTNT:** that the refresh cycle's end will show up as EPS/FCF **below** consensus. Not evidenced yet.
 
 ## Why the other two are out
@@ -35,3 +35,13 @@ HUM's disagreement is about **earnings** (how much of a published target is reac
 | 4 | GILD/CSX Pass; label total vs price returns; label weights | **Done.** |
 
 **To verify (open):** HUM MA revenue base and margin sensitivity vs 10-K; post-12/10 consensus (needs Bloomberg/FactSet); FTNT call-transcript location for the pricing contribution.
+
+## Response to GPT review (comment 7614460096)
+| # | Point | Status |
+|---|---|---|
+| 1 | $100B MA revenue base too low; rebuild from members × PMPM | **Done.** Verified the SEC exhibit (Q3 premiums $28.619B, 9M $85.746B, PMPM $1,477, 6,456.9k members). FY28 = 6.5M × 12 × $1,578 = $123.1B; 100bp = $7.78 EPS; $115–130B sensitivity ($7.27–8.22). Group MA excluded. |
+| 2 | −50bp and −$1 are scenarios; avoid double-counting Medicaid; bridge the Bear | **Done.** Medicaid delay set to $0 (already inside the $42); extra −$1 shown as an alternative Base ($37.11); 25/50/75bp sensitivity; Bear now bridged (1.5% margin → $30.33); $25 kept only as an unweighted stress test. |
+| 3 | The multiple is the key; +0.3% is only an observation; label weights; total-return convention | **Done.** Title is now Conditional Long (research draft); 14x basis stated with secondary sources and marked to verify; +0.3% moved to "observation only"; price-implied EPS now net of the $3.54 dividend ($33.2 at 14x); weights labelled as assumptions. |
+| 4 | FTNT: 63.2% from SEC table; "constant multiple" wording | **Done.** |
+
+**Open gaps (stated, not forced):** post-12/10 consensus; same-basis historical and peer forward P/E for the 14x; 2027–28 members × PMPM path.

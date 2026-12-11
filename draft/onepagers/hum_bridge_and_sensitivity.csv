@@ -1,23 +1,38 @@
 HUM bridge: company FY28 target -> our Base,EPS $,source / reason
 Company FY28 target (excl. BY2028 Stars outperformance),42.0,"Investor Update 2026-12-10, slide 45"
-"Individual MA margin 2.5% instead of 3%+ (new-member cost trend, 2028 rate notice)",-3.16,our judgement; 50bp x EPS-per-100bp
-Medicaid / CenterWell ramp slower than plan,-1.0,our judgement; Medicaid margin plan already 'slightly delayed' (slide 32)
-Stars outperformance: excluded from target; we also exclude it,0.0,"company: one-time, for investments and shareholder returns (slide 25)"
+Scenario: individual-MA margin 2.5% instead of 3%+ (medical-cost / rate risk),-3.89,scenario; 50bp x EPS-per-100bp
+Medicaid delay,0.0,"already disclosed at the same Investor Update (slide 32), assumed inside the $42 target"
+Stars outperformance (excluded from target; we also exclude it),0.0,"company: one-time, for investments and shareholder returns (slide 25)"
 Share count: buybacks only offset dilution,0.0,slides 42-43
-= Our Base FY28 adj. EPS,37.84,
+= Our Base FY28 adj. EPS,38.11,"scenario, not evidence"
+Alternative Base with extra -$1 Medicaid/CenterWell,37.11,shown side by side
+Bear (bridged): MA margin 1.5%,30.33,42 - 1.5 x EPS-per-100bp
+Stress test (not weighted),25.0,adds a policy / risk-adjustment shock
 
-Input: EPS per 100bp of individual-MA margin,6.32,MA revenue $100.0B x 1% x (1-0.23) / 121.8M shares
+FY28 individual-MA revenue ($B),123.1,"6.5M members x 12 x PMPM $1,578 (Q3-26 $1,477 grown 4.5%/yr)"
+EPS per 100bp of individual-MA margin,7.78,x (1-0.23) / 121.8M shares
 
-"Price-implied FY28 EPS (12m, 10% cost of equity) at P/E",EPS $,vs company $42
-12x,38.98,-7%
-14x,33.41,-20%
-15x,31.19,-26%
-16x,29.24,-30%
+Revenue-base sensitivity ($B),EPS per 100bp,Base EPS (-50bp)
+115.0,7.27,38.36
+123.1,7.78,38.11
+130.0,8.22,37.89
+
+Medical-cost / margin shortfall (bp),FY28 EPS,
+25,40.05,
+50,38.11,
+75,36.16,
+
+"Price-implied FY28 EPS (12m, 10% total return, net of $3.54 dividend) at P/E",EPS $,vs company $42
+12x,38.69,-8%
+14x,33.16,-21%
+15x,30.95,-26%
+16x,29.01,-31%
 
 Total return 12m (incl. $3.54 div): FY28 EPS down / P/E across,10x,12x,14x,16x
 $25.00,-40%,-29%,-17%,-5%
-$31.20,-26%,-11%,+4%,+18%
-$35.00,-17%,-0%,+16%,+33%
-$37.84,-10%,+8%,+25%,+43%
+$30.33,-28%,-14%,+1%,+15%
+$33.16,-21%,-6%,+10%,+26%
+$37.11,-12%,+6%,+23%,+40%
+$38.11,-10%,+8%,+26%,+44%
 $42.00,-0%,+19%,+39%,+59%
 $44.00,+4%,+25%,+46%,+66%

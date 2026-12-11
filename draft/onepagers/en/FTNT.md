@@ -5,10 +5,10 @@ title: "FTNT — Fortinet Inc."
 <div class="hdr"><span class="tk">FTNT · Fortinet Inc. (Nasdaq)</span><span class="call pass">WATCH / RESEARCH ONLY</span></div>
 <div class="meta">Price $171.39 (close 2026-12-10) · Mkt cap ≈ $127.3B · Horizon 12 months · Screen flagged it as a LONG lead (momentum 90th pct); fundamentals point the other way</div>
 
-**Recommendation.** Watch / research only. **Not a short.** At ~44x FY27 consensus EPS ($3.90), the downside in our scenarios comes mainly from multiple compression: at today's multiple, even our Bear EPS returns only −10%. We have no evidence yet that the refresh cycle's end pushes FY27/FY28 EPS or FCF **below consensus**, which is the bar for a short. Shown as the counter-example where the screen's long signal and the fundamentals disagree. Borrow cost and squeeze risk are not modelled.
+**Recommendation.** Watch / research only. **Not a short.** At ~44x FY27 consensus EPS ($3.90), the downside in our scenarios comes mainly from multiple compression: holding today's ~44x forward multiple, even our Bear EPS returns only −10%. We have no evidence yet that the refresh cycle's end pushes FY27/FY28 EPS or FCF **below consensus**, which is the bar for a short. Shown as the counter-example where the screen's long signal and the fundamentals disagree. Borrow cost and squeeze risk are not modelled.
 
 ### 1. How Fortinet makes money
-Firewall appliances on proprietary ASICs (product: $765M in Q3-26, +37%) plus FortiGuard security subscriptions and support (service ≈ $1.31B, ~63% of Q3 revenue: our arithmetic from the release's $2.08B total and $765M product; to reconcile with the financial table). Q3-26 revenue $2.08B (+20%); non-GAAP operating margin ~38%; FCF $865M in the quarter.
+Firewall appliances on proprietary ASICs (product: $765M in Q3-26, +37%) plus FortiGuard security subscriptions and support (service $1.3134B of $2.0784B total = 63.2% of Q3 revenue, per the SEC financial table). Q3-26 revenue $2.08B (+20%); non-GAAP operating margin ~38%; FCF $865M in the quarter.
 
 ### 2. What the market is betting on
 | | 2026 | 2027 | Source |
@@ -22,8 +22,8 @@ Firewall appliances on proprietary ASICs (product: $765M in Q3-26, +37%) plus Fo
 - **Refresh cycle is maturing:** ~650k units reach end-of-service by end-2026, then ~350k lower-end units in 2027; product growth slowed from 52% (Q2) to 37% (Q3).
 - **Missing link:** evidence that post-refresh product demand drives FY27/FY28 EPS/FCF **below** consensus ($3.90 FY27 EPS). Until then the disagreement is mostly the multiple.
 
-### 4. Valuation: EPS revision vs multiple compression (price return; no dividend)
-| Scenario | FY28 EPS | Value at today's ~44x | EPS-only return | Scenario P/E | Value | EPS + multiple |
+### 4. Valuation: constant multiple vs multiple compression (price return; no dividend)
+| Scenario | FY28 EPS | Value at constant ~44x (rolling FY27 fwd P/E) | Constant-multiple return | Scenario P/E | Value | EPS + multiple |
 |---|---|---|---|---|---|---|
 | Bear: refresh hangover | $3.50 | $154 | −10% | 28x | $98 | −43% |
 | Base: ~7%/yr EPS growth | $4.10 | $180 | +5% | 35x | $144 | −16% |
@@ -35,4 +35,4 @@ Firewall appliances on proprietary ASICs (product: $765M in Q3-26, +37%) plus Fo
 - **Verify:** FY28 consensus EPS; buyback size (authorisation raised by $1.2B); short interest / borrow cost.
 - **Weakest assumption:** that the multiple compresses even though consensus growth is already modest; the stock roughly doubled in 2026 while estimates moved little.
 
-<div class="src">Sources: Fortinet Q3-26 release (ITWeb, itWire, IT Brief); Q2-26 8-K (sec.gov); Zacks/TradingView Q3 call notes; Trefis; Investing.com (Q3 analysis); Kalkine (Dec-2 conference); Yahoo Finance estimates; MarketWatch/Yahoo on the Aug-2025 refresh-cycle sell-off. Valuation: draft/onepagers/valuation.py.</div>
+<div class="src">Sources: Fortinet Q3-26 release (ITWeb, itWire, IT Brief); Q2-26 and Q3-26 8-K exhibits (sec.gov); Zacks/TradingView Q3 call notes; Trefis; Investing.com (Q3 analysis); Kalkine (Dec-2 conference); Yahoo Finance estimates; MarketWatch/Yahoo on the Aug-2025 refresh-cycle sell-off. Valuation: draft/onepagers/valuation.py.</div>

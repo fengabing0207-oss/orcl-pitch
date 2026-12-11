@@ -1,8 +1,8 @@
 ticker,scenario,FY28_EPS,PE_end2027,value_end2027,total_return_12m,reason
-HUM,Bear,25.0,10.0,250.0,-0.4038,MA margin ~1.5% (adverse selection / policy cut); market keeps distrusting targets
-HUM,Base,37.84,14.0,529.76,0.2541,bridge below: company $42 less MA-margin and Medicaid/CenterWell haircuts
+HUM,Bear,30.33,10.0,303.3,-0.2784,MA margin 1.5% (bridged from $42); de-rated to 10x
+HUM,Base,38.11,14.0,533.54,0.263,company $42 less 50bp MA-margin scenario; 14x = below HMO industry ~16x
 HUM,Bull,44.0,15.0,660.0,0.5604,company target met plus some Stars outperformance
-HUM,Weighted (25/50/25 assumption),,,492.38,0.1662,total return incl. 12m dividends
+HUM,Weighted (25/50/25 assumption),,,507.59,0.202,total return incl. 12m dividends
 GILD,Bear,8.5,13.0,110.5,-0.3283,IRA spillover > $1.5B; Yeztugo stalls; M&A dilutes
 GILD,Base,10.0,16.0,160.0,-0.0361,FY27 consensus ~$9.6 plus modest FY28 growth (company guides EPS up in 2028)
 GILD,Bull,11.0,18.0,198.0,0.1883,prevention franchise compounds; Yeztugo well above $2B
