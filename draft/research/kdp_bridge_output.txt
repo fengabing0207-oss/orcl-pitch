@@ -1,0 +1,10 @@
+Shares 1,427.6M -> equity $47.24B
+Net debt (after Nov proceeds, incl. deferred consideration) $26.09B
+EV $82.04B  |  EV / LTM PF adj. EBITDA ex refund (6.723B) = 12.2x
+
+Implied Coffee EV ($B) = consolidated EV - Beverage EBITDA x multiple
+Bev EBITDA ($B) \ Bev multiple:  12x     14x     16x
+            3.4     41.2 (12.4x)    34.4 (10.4x)    27.6 ( 8.3x)
+            3.8     36.4 (12.5x)    28.8 ( 9.9x)    21.2 ( 7.3x)
+            4.2     31.6 (12.5x)    23.2 ( 9.2x)    14.8 ( 5.9x)
+(in brackets: implied Coffee EV / residual Coffee EBITDA; corporate costs not allocated)
