@@ -159,6 +159,7 @@ def quarterly_from_durations(entries):
             by_start.setdefault(start, []).append((end, e["val"], filed, days))
 
     # Year-to-date differences: Q = YTD(this) - YTD(previous) with the same start
+    derived = {}
     for start, items in by_start.items():
         items.sort()
         for i in range(1, len(items)):
@@ -168,8 +169,18 @@ def quarterly_from_durations(entries):
             if 60 <= gap_days <= 130:
                 q_val = val - prev_val
                 q_filed = max(filed, prev_filed)
-                if end not in quarters:
-                    quarters[end] = (q_val, q_filed)
+                if end not in derived:
+                    derived[end] = (q_val, q_filed)
+    for end, (q_val, q_filed) in derived.items():
+        if end not in quarters:
+            quarters[end] = (q_val, q_filed)
+        else:
+            # Data-quality check: filers occasionally tag a full-year number with a
+            # 3-month context (e.g. Oracle FY21 revenue). If the direct quarter and the
+            # YTD-derived quarter disagree by more than 10%, trust the derived one.
+            direct = quarters[end][0]
+            if q_val != 0 and abs(direct - q_val) / abs(q_val) > 0.10:
+                quarters[end] = (q_val, q_filed)
     return quarters
 
 

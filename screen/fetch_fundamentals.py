@@ -44,7 +44,9 @@ CONCEPTS = {
 
 # Read the CIK map
 rows = []
-with open(os.path.join(HERE, "cik_map.csv")) as f:
+import sys
+INPUT = sys.argv[1] if len(sys.argv) > 1 else "cik_map.csv"
+with open(os.path.join(HERE, INPUT)) as f:
     reader = csv.DictReader(f)
     for row in reader:
         rows.append(row)
@@ -91,7 +93,7 @@ for row in rows:
     print(sym, cik, entity)
     time.sleep(0.25)   # SEC asks for <= 10 requests per second
 
-with open(os.path.join(HERE, "data", "fetch_log.csv"), "w", newline="") as out:
+with open(os.path.join(HERE, "data", "fetch_log.csv" if INPUT == "cik_map.csv" else "fetch_log_ext.csv"), "w", newline="") as out:
     writer = csv.writer(out)
     writer.writerow(["symbol", "cik", "entity_name", "error"])
     for r in log_rows:

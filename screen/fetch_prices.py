@@ -21,7 +21,9 @@ os.makedirs(OUT_DIR, exist_ok=True)
 
 # 1) Read the universe file
 symbols = []
-with open(os.path.join(HERE, "universe.csv")) as f:
+import sys
+INPUT = sys.argv[1] if len(sys.argv) > 1 else "universe.csv"
+with open(os.path.join(HERE, INPUT)) as f:
     reader = csv.DictReader(f)
     for row in reader:
         symbols.append(row["symbol"])
@@ -88,7 +90,7 @@ for sym in all_series:
     for m in all_series[sym]:
         months.add(m)
 months = sorted(months)
-wide_path = os.path.join(HERE, "data", "prices_monthly.csv")
+wide_path = os.path.join(HERE, "data", "prices_monthly.csv" if INPUT == "universe.csv" else "prices_monthly_ext.csv")
 with open(wide_path, "w", newline="") as out:
     writer = csv.writer(out)
     header = ["month"] + list(all_series.keys())

@@ -1,0 +1,13 @@
+qm_rank,symbol,group,qm,facc_pct,mom_pct,ngap_pct,mcap_B,flags
+3,HUM,healthcare (not in index),0.7880,0.6388,0.8800,0.8452,51.8074,
+5,FTNT,index,0.7530,0.6925,0.9000,0.6667,127.2742,
+6,MU,index,0.7488,0.9648,0.9600,0.3214,812.6867,price already implies more growth than delivered (low N-GAP); memory cycle: margins near a peak
+8,KDP,index,0.7136,0.6794,0.6400,0.8214,45.2042,revenue jump likely includes an acquisition: check organic growth
+16,CSX,index,0.6318,0.7583,0.7800,0.3571,89.3331,price already implies more growth than delivered (low N-GAP)
+18,GILD,index,0.6223,0.6722,0.7900,0.4048,211.9069,
+21,STX,index,0.6082,0.8488,0.9400,0.0357,117.0602,price already implies more growth than delivered (low N-GAP); storage cycle: margins near a peak
+25,TXN,index,0.5950,0.8336,0.8800,0.0714,248.4766,price already implies more growth than delivered (low N-GAP)
+26,WDC,index,0.5949,0.8748,0.9100,0.0000,113.9482,price already implies more growth than delivered (low N-GAP); storage cycle: margins near a peak
+31,EBAY,index,0.5823,0.7537,0.6600,0.3333,45.9433,price already implies more growth than delivered (low N-GAP)
+41,CRWD,index,0.5515,0.6173,0.9300,0.1071,246.8120,price already implies more growth than delivered (low N-GAP)
+50,AAPL,index,0.5306,0.6932,0.7200,0.1786,5024.0317,price already implies more growth than delivered (low N-GAP)
