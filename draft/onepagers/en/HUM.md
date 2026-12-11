@@ -2,39 +2,45 @@
 title: "HUM — Humana Inc."
 ---
 
-<div class="hdr"><span class="tk">HUM · Humana Inc. (NYSE)</span><span class="call watch">WATCH → LONG ON TRIGGER</span></div>
-<div class="meta">Price $425.25 (close 2026-12-10) · Mkt cap ≈ $51.8B · Horizon 12–18 months · Not in Nasdaq-100 (healthcare lead from screen)</div>
+<div class="hdr"><span class="tk">HUM · Humana Inc. (NYSE)</span><span class="call long">LONG — MODERATE CONVICTION</span></div>
+<div class="meta">Price $425.25 (close 2026-12-10, the day of the Investor Update) · Mkt cap ≈ $51.8B · Horizon 12 months (value at end-2027 on FY28 EPS) · Healthcare lead from screen, not in Nasdaq-100</div>
 
-**Recommendation.** Not a buy at $425 yet. The 2028 earnings recovery is real and partly contractual, but the price already discounts most of our base case (base +14%, probability-weighted +7%, ±43% tails). Becomes a Long if (a) management's 2027 outlook (Feb-2027) confirms a path to ≥2.5% individual MA margin in 2028, or (b) the stock trades ≤ ~$385, where base-case return is ≥25%.
+**Recommendation.** Long, moderate conviction. On 12/10 management set FY27 adj. EPS **≥ $20** and a FY28 target of **≥ $42**, excluding BY2028 Stars outperformance. The stock barely moved (+0.3%). At 14x, the price implies FY28 EPS of ~$33, about 20% below the target. Our bridge, which haircuts the target for medical-cost and policy risk, gets to ~$38. Base total return **+25%**; scenario-weighted **+17%** (bull +56% / bear −40%). The call depends on the multiple (see grid), so we size it as moderate.
 
 ### 1. How Humana makes money
-Insurance segment: Medicare Advantage (individual MA ≈ 6.5M members, group MA ≈ 0.73M), Medicaid (13 states), stand-alone Part D. CenterWell: senior primary care, pharmacy and home health (≥$25B 2026 revenue). Q3-26 revenue $41.2B (+26%). Profit = premiums (incl. CMS Star-rating bonuses) minus medical costs; every 100bp of benefit ratio ≈ $1.4B pre-tax at today's scale.
+Insurance: individual Medicare Advantage (≈ 6.5M members), group MA, Medicaid (13 states), Part D. CenterWell: primary care, pharmacy, home health. Q3-26 revenue $41.2B (+26%). Profit = premiums (incl. CMS Star-rating bonus) − medical cost. Our estimate: each 100bp of individual-MA margin ≈ **$6.3 of FY28 EPS** ($100B MA revenue, 23% tax, 121.8M shares).
 
-### 2. What the market is betting on
-| | 2026 | 2028 | Source |
+### 2. What the market is betting on (12-month convention, 10% cost of equity)
+| | FY27 | FY28 | Source |
 |---|---|---|---|
-| Company | Adj. EPS ≥ $9.50 (raised from ≥ $9.00) | Individual MA pre-tax margin ≥ 3% | Q3-26 8-K |
-| Consensus | — | EPS ≈ $37.8 (to verify; single secondary source) | Fiscal.ai via KeyBanc note |
-| **Price-implied** | | **FY28 EPS ≈ $32.7** (15x, 10% discount, 1.5 yrs) → **~14% haircut to consensus** | Our calc |
+| Company | Adj. EPS ≥ $20 (detail with Q4 results) | Target ≥ $42, excl. BY2028 Stars outperformance; individual MA margin 3%+ | Investor Update 12/10, slides 19, 45, 49 |
+| **Price-implied** | | **$33.4 at 14x · $31.2 at 15x · $39.0 at 12x** | Our calc |
+| **Our Base** | | **$37.8** (bridge below) | valuation.py |
 
-### 3. Where we (partly) disagree, and the evidence
-- **Stars uplift is locked in:** 2028 bonus-year member-weighted rating 4.17; 95% of members in ≥4-star plans vs 20% a year earlier. The bonus is formula-driven, not execution-driven.
-- **But pass-through is unknown:** management will "size how much we will invest, and roughly how much we will pass through to earnings." Consensus ≈ full pass-through; the price ≈ partial. **This is the debate.**
-- **Cost of growth is visible:** individual MA +~25% in 2026; Q3 consolidated benefit ratio 93.9% (+280bp y/y); favourable prior-period development fell to $67M from $275M.
+### 3. Where we disagree, and the evidence: target → our Base
+| Bridge step | FY28 EPS | Basis |
+|---|---|---|
+| Company target (Stars outperformance excluded) | $42.00 | Slide 45 |
+| MA margin 2.5% not 3%+ (new-member cost trend, 2028 rate notice) | −$3.16 | Our judgement: −50bp × $6.32 |
+| Medicaid / CenterWell slower than plan | −$1.00 | Medicaid plan already "slightly delayed" (slide 32) |
+| Stars outperformance | $0.00 | Company: one-time, for investments and buybacks (slide 25) |
+| **Our Base** | **$37.84** | ~90% of target, vs ~80% implied at 14x |
 
-### 4. Valuation range and downside (value at end-2027 on FY28 EPS; 25/50/25)
-| | FY28 EPS | P/E | Value | 12m return |
-|---|---|---|---|---|
-| Bear: MA margin ~1.5% (policy cut / bonus reinvested) | $22 | 11x | $242 | −42% |
-| Base: MA margin ~2.5% (partial pass-through) | $32 | 15x | $480 | +14% |
-| Bull: ≥3% path (≈ consensus) | $38 | 16x | $608 | +44% |
-| **Probability-weighted** | | | **$453** | **+7%** |
+Why we give the target more credit than the price does: the Stars baseline is published (bonus-year 2028 rating 4.17; 95% of members in ≥4-star plans vs 20%); 2027 bids were priced for margin; and the target already leaves out the Stars upside. Against us: Q3 benefit ratio 93.9% (+280bp y/y) after ~25% individual-MA growth.
 
-### 5. Catalysts (12–18 months), what changes our mind, what to verify
-- **Jan–Feb 2027 — 2028 MA Advance Notice:** effective rate growth for Humana > 2pp below cost trend → stay out.
-- **Feb 2027 — Q4-26 results / 2027 guide / pass-through sizing:** 2027 adj. EPS guide < $16 or 3% 2028 target withdrawn → Pass.
-- **Quarterly 2027 benefit ratio:** > +100bp y/y not explained by mix → bear case.
-- **Verify:** FY27/FY28 consensus from Bloomberg/FactSet; Stars bonus $ sizing; exposure to risk-adjustment rule changes.
-- **Weakest assumption:** that 2027 new-member cost trend normalises (adverse selection after 25% growth).
+### 4. Valuation (FY28 EPS × P/E at end-2027; total return incl. $3.54 dividends; 25/50/25 = scenario-weight assumption)
+| | EPS | P/E | Value | Return | EPS \\ P/E | 10x | 12x | 14x | 16x |
+|---|---|---|---|---|---|---|---|---|---|
+| Bear | $25.0 | 10x | $250 | −40% | $31.2 | −26% | −11% | +4% | +18% |
+| Base | $37.8 | 14x | $530 | +25% | $37.8 | −10% | +8% | +25% | +43% |
+| Bull | $44.0 | 15x | $660 | +56% | $42.0 | 0% | +19% | +39% | +59% |
+| **Weighted** | | | **$492** | **+17%** | | | | | |
 
-<div class="src">Sources: Humana Q3-26 8-K prepared remarks (sec.gov); Q3-26 call transcripts (Nasdaq, Fortune); Becker's Payer, Fierce Healthcare, Zacks, 24/7 Wall St (Nov-2026); Stocktwits on KeyBanc / Morgan Stanley; Humana Q4-25 release; Simply Wall St (dividend). Valuation: draft/onepagers/valuation.py.</div>
+### 5. Catalysts, what changes our mind, what to verify
+- **Late Jan–Feb 2027 — 2028 MA Advance Notice:** effective rate growth well below cost trend → cut to Watch.
+- **Feb 2027 — Q4 results and detailed 2027 guide:** guide below the stated ≥$20 floor (serious slippage), or FY28 target cut below ~$38 → exit. (We do not assume a Stars pass-through figure will be disclosed.)
+- **Apr 2027 final rate notice; quarterly 2027 benefit ratios:** > +100bp y/y not explained by mix → bear case.
+- **Verify:** MA revenue base and margin sensitivity against the 10-K; post-12/10 consensus (Bloomberg/FactSet).
+- **Weakest assumption:** that the ~25% new-member cohort's cost trend normalises in 2027, and that a 14x multiple holds while policy risk persists.
+
+<div class="src">Sources: Humana Investor Update 2026-12-10 (humana.gcs-web.com, slides 19, 25, 32, 42–45, 49); Q3-26 8-K prepared remarks (sec.gov); Q3-26 coverage (Becker's Payer, Fierce Healthcare, Zacks); Yahoo Finance daily prices (12/09 $424.00 → 12/10 $425.25). Model: draft/onepagers/valuation.py → hum_bridge_and_sensitivity.csv.</div>

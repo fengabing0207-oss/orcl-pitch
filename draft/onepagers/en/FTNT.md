@@ -2,37 +2,36 @@
 title: "FTNT — Fortinet Inc."
 ---
 
-<div class="hdr"><span class="tk">FTNT · Fortinet Inc. (Nasdaq)</span><span class="call short">SHORT — LOW CONVICTION</span></div>
+<div class="hdr"><span class="tk">FTNT · Fortinet Inc. (Nasdaq)</span><span class="call pass">WATCH / RESEARCH ONLY</span></div>
 <div class="meta">Price $171.39 (close 2026-12-10) · Mkt cap ≈ $127.3B · Horizon 12 months · Screen flagged it as a LONG lead (momentum 90th pct); fundamentals point the other way</div>
 
-**Recommendation.** Low-conviction short / avoid. At ~44x FY27 consensus EPS the price implies ~19% a year owner-FCF growth for a decade, while the sell side models ~11.5% revenue growth for 2027 and part of 2026's billings growth came from price increases. Probability-weighted 12-month value $145 (−16%), with an asymmetric payoff for a short (bear −43% vs bull +13%). **Honest caveat:** the disagreement is mostly about the multiple, and shorting a top-decile momentum stock fights the only signal our backtest found consistently positive.
+**Recommendation.** Watch / research only. **Not a short.** At ~44x FY27 consensus EPS ($3.90), the downside in our scenarios comes mainly from multiple compression: at today's multiple, even our Bear EPS returns only −10%. We have no evidence yet that the refresh cycle's end pushes FY27/FY28 EPS or FCF **below consensus**, which is the bar for a short. Shown as the counter-example where the screen's long signal and the fundamentals disagree. Borrow cost and squeeze risk are not modelled.
 
 ### 1. How Fortinet makes money
-Firewall appliances on proprietary ASICs (product: $765M in Q3-26, +37%) plus FortiGuard security subscriptions and support (service ≈ 63% of revenue). Q3-26 revenue $2.08B (+20%); non-GAAP operating margin ~38%; FCF $865M in the quarter.
+Firewall appliances on proprietary ASICs (product: $765M in Q3-26, +37%) plus FortiGuard security subscriptions and support (service ≈ $1.31B, ~63% of Q3 revenue: our arithmetic from the release's $2.08B total and $765M product; to reconcile with the financial table). Q3-26 revenue $2.08B (+20%); non-GAAP operating margin ~38%; FCF $865M in the quarter.
 
 ### 2. What the market is betting on
 | | 2026 | 2027 | Source |
 |---|---|---|---|
 | Company | Rev $8.125–8.215B; billings $9.568–9.718B (+28% mid); EPS $3.54–3.58 | Billings & revenue to "outpace market growth"; subscription growth to improve | Q3-26 release; Dec-2 conference |
 | Consensus | Rev $8.17B | Rev $9.11B (+11.5%); EPS ≈ $3.90 | Yahoo Finance; Yahoo/24-7 article |
-| **Price-implied** | | **~19%/yr owner-FCF growth for 10 years** (2-stage DCF, r 9%) | Our screen |
+| **Price-implied** | | ~19%/yr owner-FCF growth over 10 years (2-stage DCF, r 9%): a long-duration figure, **not directly comparable** with one-year consensus revenue growth | Our screen |
 
-### 3. Where we disagree, and the evidence
-- **Part of the growth is price, not volume:** ~10pp of billings growth came from price increases; pricing has "stabilised, not improved."
+### 3. What we would need for a short (not yet met)
+- **Part of the growth is price, not volume:** ~10pp of billings growth reportedly from price increases; pricing "stabilised, not improved" (secondary sources: Zacks, Trefis; original call location to verify).
 - **Refresh cycle is maturing:** ~650k units reach end-of-service by end-2026, then ~350k lower-end units in 2027; product growth slowed from 52% (Q2) to 37% (Q3).
-- **The price is ahead of the analysts:** consensus 2027 revenue growth (11.5%) is well below what the price needs.
+- **Missing link:** evidence that post-refresh product demand drives FY27/FY28 EPS/FCF **below** consensus ($3.90 FY27 EPS). Until then the disagreement is mostly the multiple.
 
-### 4. Valuation range (value at end-2027 on FY28 EPS; 25/50/25)
-| | FY28 EPS | P/E | Value | Stock return |
-|---|---|---|---|---|
-| Bear (good for short): refresh hangover | $3.50 | 28x | $98 | −43% |
-| Base: ~7%/yr EPS growth | $4.10 | 35x | $144 | −16% |
-| Bull (bad for short): AI DC / SASE re-acceleration | $4.60 | 42x | $193 | +13% |
-| **Probability-weighted** | | | **$145** | **−16%** |
+### 4. Valuation: EPS revision vs multiple compression (price return; no dividend)
+| Scenario | FY28 EPS | Value at today's ~44x | EPS-only return | Scenario P/E | Value | EPS + multiple |
+|---|---|---|---|---|---|---|
+| Bear: refresh hangover | $3.50 | $154 | −10% | 28x | $98 | −43% |
+| Base: ~7%/yr EPS growth | $4.10 | $180 | +5% | 35x | $144 | −16% |
+| Bull: AI DC / SASE re-acceleration | $4.60 | $202 | +18% | 42x | $193 | +13% |
 
 ### 5. Catalysts, what changes our mind, what to verify
-- **~3 Feb 2027 — Q4-26 / FY27 guide:** FY27 billings guide ≥ 15% with subscription acceleration → cover.
-- **Quarterly:** product growth back above 30% with flat pricing → thesis wrong.
+- **~3 Feb 2027 — Q4-26 / FY27 guide:** an FY27 guide implying EPS clearly below $3.90 would open a short case; ≥ 15% billings growth with subscription acceleration closes it.
+- **Quarterly:** product growth back above 30% with flat pricing → the bear view is wrong.
 - **Verify:** FY28 consensus EPS; buyback size (authorisation raised by $1.2B); short interest / borrow cost.
 - **Weakest assumption:** that the multiple compresses even though consensus growth is already modest; the stock roughly doubled in 2026 while estimates moved little.
 

@@ -1,33 +1,37 @@
-# Candidate ranking (Round 4, draft for GPT review) — as of 2026-12-10 close
+# Candidate ranking (Round 5) — as of 2026-12-10 close
 
-**Bottom line: the evidence supports one pitch-worthy name, and only conditionally.** HUM is the best idea, but at $425 it is a Watch with a defined Long trigger, not a buy today. FTNT is the second-best document, as a low-conviction short that partly fails our own "not just the multiple" rule. GILD and CSX are Pass at current prices.
+**Bottom line: the evidence supports one actionable idea, HUM (Long, moderate conviction).** The second document, FTNT, is a research-only counter-example, **not a second trade**. GILD and CSX: Pass.
 
-| Rank | Ticker | Call | Prob-weighted 12m | Bull / Bear | Variant in one line | Dated test |
+| Rank | Ticker | Call | Weighted 12m total return* | Bull / Bear | Variant in one line | Dated test |
 |---|---|---|---|---|---|---|
-| 1 | **HUM** | Watch → Long on trigger | +7% | +44% / −42% | Price discounts ~14% of the 2028 Stars-driven recovery; the debate is how much of the formula-driven bonus passes through to EPS | 2028 Advance Notice (Jan–Feb 2027); Q4 call + 2027 guide (Feb 2027) |
-| 2 | **FTNT** | Short, low conviction | −16% (stock) | +13% / −43% | Price implies ~19%/yr FCF growth for a decade; consensus models ~11.5% 2027 revenue growth, with price-driven billings and a maturing refresh cycle | Q4 / FY27 guide (~3 Feb 2027) |
-| 3 | GILD | Watch / Pass | −5% | +19% / −33% | No variant: growth is real but already priced (~17.6x FY27, +47% in a year) | FY27 guide (Feb 2027) |
-| 4 | CSX | Pass | −2% | +29% / −33% | No variant: ~half of Q3 revenue growth was fuel; price implies ~2x historical growth | FY27 guide (Jan 2027) |
+| 1 | **HUM** | **Long, moderate conviction** | **+17%** | +56% / −40% | Management set FY28 ≥ $42 (excl. Stars outperformance) on 12/10; the stock didn't move. At 14x the price implies ~$33 (~80% of target); our bridge says ~$38 (~90%) | 2028 Advance Notice (late Jan–Feb 2027); Q4 + detailed 2027 guide (Feb 2027) |
+| 2 | **FTNT** | **Watch / research only** | −16% (price) | +13% / −43% | The downside is mostly multiple compression; no evidence yet that EPS/FCF fall below consensus | FY27 guide (~3 Feb 2027) |
+| 3 | GILD | Watch / Pass | −5% | +19% / −33% | No variant: growth already priced | FY27 guide (Feb 2027) |
+| 4 | CSX | Pass | −2% | +29% / −33% | No variant: ~half of Q3 growth was fuel | FY27 guide (Jan 2027) |
 
-## Why these two
-- **HUM** has the only variant that rests on an operating driver we can check, not on a multiple. The Stars uplift is formula-driven (95% of members in ≥4-star plans for bonus year 2028, vs 20%). The open question, pass-through, gets answered in public within about three months.
-- **FTNT** has the best payoff shape on our numbers for a short (bear −43% vs bull +13%), and a hard, dated test in the FY27 guide.
+\* Value at end-2027 = FY28 EPS × P/E; total return includes 12 months of dividends; 25/50/25 are scenario-weight assumptions, not estimated probabilities.
+
+## Why these two documents
+- **HUM:** a specific, checkable gap between a company target and the price, bridged line by line (`hum_bridge_and_sensitivity.csv`), with public tests in Jan–Feb 2027.
+- **FTNT:** kept as the counter-example our process needs: the screen flagged it as a long; the fundamentals say "priced for more than consensus". The evidence still doesn't meet the bar for a short. It shows the process can say "no".
 
 ## Why #1 beats #2
-1. **Kind of disagreement:** HUM's debate is about earnings (how much of a known bonus reaches EPS). FTNT's is mostly about the multiple: consensus already expects deceleration, and the price has ignored that for a year. Our process rule is to stop when the disagreement reduces to the multiple. HUM passes that rule; FTNT only partly does.
-2. **Evidence quality:** HUM's key input (Star ratings) is already published by CMS. FTNT's key input (post-refresh demand) is a forecast.
-3. **Fighting the tape:** FTNT sits in the 90th momentum percentile, and momentum was the one signal our backtest found consistently positive (though not significant). A short fights that.
-4. **Against HUM:** its payoff is symmetric at today's price (±43%), so it needs a trigger. FTNT's asymmetry is better. Ranking HUM first is a judgement that **evidence quality beats payoff shape**. GPT: please challenge this.
+HUM's disagreement is about **earnings** (how much of a published target is reached), backed by published inputs (Star ratings, 2027 bids priced for margin). FTNT's is about the **multiple**: at today's multiple even our Bear EPS loses only 10%. Our rule is to stop when the disagreement reduces to the multiple. HUM passes it; FTNT fails it.
 
-## Weakest assumption of each finalist
-- **HUM:** that the 2027 cost trend of the ~25% new-member cohort normalises (adverse selection), so that a ≥2.5% MA margin in 2028 is reachable. Secondary: FY28 consensus ($37.8) is from a single secondary source.
-- **FTNT:** that the multiple compresses even though consensus growth is already modest. The stock roughly doubled in 2026 while estimates moved little.
+## Weakest assumption of each
+- **HUM:** (1) that the 2027 cost trend of the ~25% new-member cohort normalises, so a ≥2.5% individual-MA margin is reachable in 2028; (2) that 14x holds while policy risk persists. At 12x our Base returns only +8% (grid in the one-pager).
+- **FTNT:** that the refresh cycle's end will show up as EPS/FCF **below** consensus. Not evidenced yet.
 
 ## Why the other two are out
-- **GILD:** best business of the four, but no gap between our view and the price. The $1.5B 2028 Biktarvy cut is disclosed and modelled; prevention growth is visible; ~17.6x FY27 after +47%. Base −4%. Revisit if the FY27 guide puts Yeztugo at ≥ $2B, or near ~$135.
-- **CSX:** the screen read "accelerating fundamentals", but management attributes about half of Q3 revenue growth to fuel surcharges. The price already implies about twice the 5-year growth rate. Merger optionality is not a thesis.
+- **GILD:** best business of the four, but the 2028 Biktarvy cut (~$1.5B) is disclosed and the growth is priced (~17.6x FY27 after +47%). Base −4%.
+- **CSX:** management attributes ~half of Q3 revenue growth to fuel surcharges; the price implies ~2x the 5-year growth rate. Base −2%.
 
-## Link to the quant work (appendix only)
-All four came from a screen whose only robust finding was negative ("price looks too pessimistic" earned nothing). Two of the four leads (GILD, CSX) turn out to be priced for their fundamentals; one (FTNT) flips from a long lead to a short idea. This is consistent with the screen being a lead generator, not a signal. That point goes in the appendix, not in the thesis.
+## Response to GPT review (comment 7613384581)
+| # | Point | Status |
+|---|---|---|
+| 1 | HUM missed the 12/10 Investor Update (FY27 ≥ $20, FY28 ≥ $42 excl. Stars outperformance) | **Done.** Verified against the deck (slides 19, 25, 32, 42–45, 49). One-pager re-anchored on the company target, with a target → Base bridge. Removed the $37.8 "consensus" and the old "14% Stars discount" attribution. $16 removed; the kill line is now a guide below the stated ≥ $20 floor. No promise that Stars pass-through will be disclosed. |
+| 2 | Unify timing; multiple sensitivity; old $385 trigger | **Done.** Single 12-month convention (price-implied: $31.2 at 15x, $33.4 at 14x, $39.0 at 12x). EPS × P/E return grid added. $385 trigger removed. |
+| 3 | FTNT downside comes from the multiple; split it; check wording; no short without EPS below consensus | **Done.** Relabelled Watch / research only; EPS-only vs EPS + multiple table; 19% DCF figure marked as not comparable with one-year growth; service share shown as our arithmetic from the release (to reconcile with the financial table); the 10pp pricing contribution marked as secondary source, original call location **to verify**; borrow/squeeze noted as not modelled. |
+| 4 | GILD/CSX Pass; label total vs price returns; label weights | **Done.** |
 
-**Files:** `en/*.md` (source), `pdf/*.pdf` (one page each), `valuation.py` → `valuation_scenarios.csv`.
+**To verify (open):** HUM MA revenue base and margin sensitivity vs 10-K; post-12/10 consensus (needs Bloomberg/FactSet); FTNT call-transcript location for the pricing contribution.

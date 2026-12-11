@@ -5,7 +5,7 @@ title: "CSX — CSX Corporation"
 <div class="hdr"><span class="tk">CSX · CSX Corporation (Nasdaq)</span><span class="call pass">PASS</span></div>
 <div class="meta">Price $48.21 (close 2026-12-10) · Mkt cap ≈ $89.3B · Horizon 12–18 months</div>
 
-**Recommendation.** Pass. The margin turnaround under the new CEO is real, but about half of Q3 revenue growth came from fuel surcharges, and the price already implies roughly twice CSX's 5-year growth rate. Base case about −2%, probability-weighted −2%. Merger optionality is an option, not a thesis.
+**Recommendation.** Pass. The margin turnaround under the new CEO is real, but about half of Q3 revenue growth came from fuel surcharges, and the price already implies roughly twice CSX's 5-year growth rate. Base case about −2%, scenario-weighted −2% (total return). Merger optionality is an option, not a thesis.
 
 ### 1. How CSX makes money
 Eastern US Class I railroad: merchandise (largest line; +11% revenue in Q3), intermodal ($634M in Q3, +20%), coal and other. Q3-26 revenue $4.02B (+12%, a record); operating margin 39.1% (+880bp reported, +420bp vs adjusted); volume +5%.
@@ -22,13 +22,13 @@ Eastern US Class I railroad: merchandise (largest line; +11% revenue in Q3), int
 - **The cost story is genuine:** non-fuel expenses −3% on +5% volume. But it is now consensus (EPS beat, price-target raises, e.g. TD Cowen to $55).
 - **Structural risk:** most observers expect CSX and BNSF to be disadvantaged if UP–NS is approved.
 
-### 4. Valuation range (value at end-2027 on FY28 EPS; 25/50/25)
+### 4. Valuation (value at end-2027 on FY28 EPS; total return incl. dividends; 25/50/25 = scenario-weight assumption)
 | | FY28 EPS | P/E | Value | 12m return |
 |---|---|---|---|---|
 | Bear: fuel tailwind reverses | $2.00 | 16x | $32 | −33% |
 | Base: ~9% EPS growth into FY28 | $2.45 | 19x | $47 | −2% |
 | Bull: best-in-class margin + deal | $2.80 | 22x | $62 | +29% |
-| **Probability-weighted** | | | **$47** | **−2%** |
+| **Weighted** | | | **$47** | **−2%** |
 
 ### 5. What would make us look again
 - **Jan 2027 — FY27 guide:** operating-margin guide ≥ 40% **ex-fuel** with volume growth ≥ 3%.
