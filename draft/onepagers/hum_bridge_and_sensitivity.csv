@@ -9,7 +9,7 @@ Alternative Base with extra -$1 Medicaid/CenterWell,37.11,shown side by side
 Bear (bridged): MA margin 1.5%,30.33,42 - 1.5 x EPS-per-100bp
 Stress test (not weighted),25.0,adds a policy / risk-adjustment shock
 
-FY28 individual-MA revenue ($B),123.1,"6.5M members x 12 x PMPM $1,578 (Q3-26 $1,477 grown 4.5%/yr)"
+FY28 individual-MA revenue ($B),123.1,"6.5M members (conservative scenario, not company guidance) x 12 x FY28 PMPM $1,578 (scenario assumption: Q3-26 $1,477 grown 4.5%/yr for 1.5 yrs, Q3-26 to FY28 mid-year; two full years would give $1,613)"
 EPS per 100bp of individual-MA margin,7.78,x (1-0.23) / 121.8M shares
 
 Revenue-base sensitivity ($B),EPS per 100bp,Base EPS (-50bp)
@@ -27,6 +27,11 @@ Medical-cost / margin shortfall (bp),FY28 EPS,
 14x,33.16,-21%
 15x,30.95,-26%
 16x,29.01,-31%
+
+Hurdle P/E on Base EPS,P/E needed,formula
+0% total return,11.1,(425.25 x 1.00 - 3.54) / 38.11
+10% total return,12.2,(425.25 x 1.10 - 3.54) / 38.11
+15% total return,12.7,(425.25 x 1.15 - 3.54) / 38.11
 
 Total return 12m (incl. $3.54 div): FY28 EPS down / P/E across,10x,12x,14x,16x
 $25.00,-40%,-29%,-17%,-5%

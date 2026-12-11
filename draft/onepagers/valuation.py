@@ -133,7 +133,9 @@ with open(os.path.join(HERE, "hum_bridge_and_sensitivity.csv"), "w", newline="")
     writer.writerow(["Stress test (not weighted)", HUM_STRESS_EPS, "adds a policy / risk-adjustment shock"])
     writer.writerow([])
     writer.writerow(["FY28 individual-MA revenue ($B)", round(HUM_MA_REV_2028_B, 1),
-                     f"{MA_MEMBERS_2028_M}M members x 12 x PMPM ${pmpm_2028:,.0f} (Q3-26 $1,477 grown {PMPM_GROWTH:.1%}/yr)"])
+                     f"{MA_MEMBERS_2028_M}M members (conservative scenario, not company guidance) x 12 x FY28 PMPM ${pmpm_2028:,.0f} "
+                     f"(scenario assumption: Q3-26 $1,477 grown {PMPM_GROWTH:.1%}/yr for {YEARS_TO_2028_MID} yrs, Q3-26 to FY28 mid-year; "
+                     f"two full years would give ${PMPM_Q3_2026 * (1 + PMPM_GROWTH) ** 2:,.0f})"])
     writer.writerow(["EPS per 100bp of individual-MA margin", round(eps_per_100bp, 2),
                      f"x (1-{HUM_TAX}) / {HUM_SHARES_M}M shares"])
     writer.writerow([])
@@ -149,6 +151,14 @@ with open(os.path.join(HERE, "hum_bridge_and_sensitivity.csv"), "w", newline="")
     writer.writerow(["Price-implied FY28 EPS (12m, 10% total return, net of $3.54 dividend) at P/E", "EPS $", "vs company $42"])
     for pe, eps in implied.items():
         writer.writerow([f"{pe:.0f}x", round(eps, 2), f"{eps / 42 - 1:+.0%}"])
+    writer.writerow([])
+    # Hurdle: P/E on our Base FY28 EPS needed for a given 12-month total return
+    # P/E needed = (price x (1 + hurdle) - dividend) / Base EPS
+    writer.writerow(["Hurdle P/E on Base EPS", "P/E needed", "formula"])
+    for hurdle in [0.0, 0.10, 0.15]:
+        pe_needed = (HUM_PRICE * (1 + hurdle) - HUM_DIV) / hum_base_eps
+        writer.writerow([f"{hurdle:.0%} total return", round(pe_needed, 1),
+                         f"({HUM_PRICE} x {1 + hurdle:.2f} - {HUM_DIV}) / {hum_base_eps:.2f}"])
     writer.writerow([])
     writer.writerow(["Total return 12m (incl. $3.54 div): FY28 EPS down / P/E across"] + [f"{p:.0f}x" for p in sens_pe])
     for eps in sens_eps:
@@ -174,6 +184,8 @@ with open(os.path.join(HERE, "ftnt_decomposition.csv"), "w", newline="") as f:
                          round(v_scen, 1), f"{v_scen / FTNT_PRICE - 1:+.0%}"])
 
 # Console summary
+for hurdle in [0.0, 0.10, 0.15]:
+    print(f"HUM P/E needed on Base EPS for {hurdle:.0%} total return: {(HUM_PRICE * (1 + hurdle) - HUM_DIV) / hum_base_eps:.2f}x")
 print(f"MA rev 2028 ${HUM_MA_REV_2028_B:.1f}B | EPS/100bp {eps_per_100bp:.2f} | Base {hum_base_eps:.2f} (alt {hum_base_eps_alt:.2f}) | Bear bridged {hum_bear_bridged:.2f}")
 for pe, eps in implied.items():
     print(f"HUM implied FY28 EPS at {pe:.0f}x: {eps:.2f} ({eps / 42 - 1:+.0%} vs $42)")

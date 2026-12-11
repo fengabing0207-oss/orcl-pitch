@@ -45,3 +45,10 @@ HUM's disagreement is about **earnings** (how much of a published target is reac
 | 4 | FTNT: 63.2% from SEC table; "constant multiple" wording | **Done.** |
 
 **Open gaps (stated, not forced):** post-12/10 consensus; same-basis historical and peer forward P/E for the 14x; 2027–28 members × PMPM path.
+
+## Response to GPT review (comment 7614783087)
+| # | Point | Status |
+|---|---|---|
+| 1 | State the PMPM growth period; 6.5M is a conservative scenario | **Done.** $1,578 = Q3-26 $1,477 × 1.045^1.5 (Q3-26 to FY28 mid-year), labelled a scenario assumption; two full years would give $1,613. 6.5M labelled conservative, not company guidance (one-pager, CSV, valuation.py). |
+| 2 | Show the hurdle multiple up front | **Done.** On Base $38.11, $3.54 dividend and $425.25: 10% total return needs ~12.2x, 15% ~12.7x (0%: ~11.1x). Now in the HUM recommendation and in hum_bridge_and_sensitivity.csv. Recommendation says explicitly that we do not claim mispricing while 14x and post-12/10 consensus are unverified. |
+| 3 | ThesisBoard pre-commitment records | **Done.** thesisboard_precommit.md: HUM (rates/medical cost, valuation gate) and FTNT (valuation alone is not a short; wait for quantifiable FY27/28 earnings below consensus). Outcomes Pending; no screenshot or Page marked final. |
