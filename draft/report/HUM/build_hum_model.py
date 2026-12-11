@@ -44,7 +44,7 @@ inputs = [
     ("PMPM growth exponent (model convention)", 1.5, "yrs", "Model convention, not a calendar span", "0.0"),
     ("Cost of equity / hurdle used for price-implied EPS", 0.10, "%", "Our convention", "0.0%"),
     ("Pre-12/10 consensus FY28 EPS", 37.80, "$", "TIKR article 2026-12-03 (pre-update; post-12/10 consensus not available to us)", "$#,##0.00"),
-    ("Post-12/10 broker FY28 EPS (RBC, individual estimate)", 45.08, "$", "Investing.com 2026-12-11 (RBC note); not a consensus", "$#,##0.00"),
+    ("Post-12/10 analyst aggregate FY28 EPS (mean)", 42.15, "$", "Humana IR analyst estimates page, snapshot price date 12/11/26; live, basis not defined", "$#,##0.00"),
     ("HUM 5-yr average non-GAAP forward P/E", 18.34, "x", "Seeking Alpha valuation page, snapshot 2026-03-27; dated reference only, not independently reproduced", "0.0x"),
     ("Healthcare sector median non-GAAP forward P/E", 16.50, "x", "Seeking Alpha valuation page, snapshot 2026-03-27; reference only", "0.0x"),
     ("CMS 2027 final MA rate, net", 0.0248, "%", "CMS press release 2026-04-06; industry average, not HUM-specific", "0.00%"),
@@ -112,7 +112,10 @@ rows = [
     ("Bull 12m total return", f"=(B23+{ref('Dividend, next 12 months')})/{ref('Share price (close 2026-12-10)')}-1", "0.0%"),
     ("Weighted value (assumed weights)", f"=B21*{ref('Scenario weight Bear')}+B22*{ref('Scenario weight Base')}+B23*{ref('Scenario weight Bull')}", "$#,##0"),
     ("Weighted 12m total return", f"=(B27+{ref('Dividend, next 12 months')})/{ref('Share price (close 2026-12-10)')}-1", "0.0%"),
-    ("Current price / post-12/10 RBC FY28 EPS", f"={ref('Share price (close 2026-12-10)')}/{ref('Post-12/10 broker FY28 EPS (RBC, individual estimate)')}", "0.0x"),
+    ("Current price / post-12/10 aggregate FY28 EPS", f"={ref('Share price (close 2026-12-10)')}/{ref('Post-12/10 analyst aggregate FY28 EPS (mean)')}", "0.0x"),
+    ("Base EPS vs post-12/10 aggregate", f"=B13/{ref('Post-12/10 analyst aggregate FY28 EPS (mean)')}-1", "0.0%"),
+    ("Price-implied FY28 EPS at 13x, 10% total return", f"=({ref('Share price (close 2026-12-10)')}*1.10-{ref('Dividend, next 12 months')})/13", "$#,##0.00"),
+    ("Margin needed at 13x for 10%", f"={ref('Company individual-MA pretax margin target 2028')}-({ref('Company FY28 adj. EPS target (floor)')}-B31)/B5/100", "0.00%"),
 ]
 for i, (label, formula, fmt) in enumerate(rows, start=3):
     if not label:
