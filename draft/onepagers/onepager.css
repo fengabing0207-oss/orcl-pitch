@@ -1,0 +1,21 @@
+/* CSIMA-style blue/white one-pager */
+@page { size: Letter; margin: 0.45in 0.5in; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 8.6pt; color: #1a1a1a; line-height: 1.28; }
+header#title-block-header { display: none; }
+.hdr { background: #0b2e59; color: #fff; padding: 7px 10px; display: flex; justify-content: space-between; align-items: center; }
+.tk { font-size: 14pt; font-weight: bold; }
+.call { font-weight: bold; font-size: 9.5pt; padding: 3px 8px; border-radius: 2px; }
+.call.watch { background: #f2c14e; color: #0b2e59; }
+.call.short { background: #c0392b; color: #fff; }
+.call.pass  { background: #9aa7b8; color: #0b2e59; }
+.call.long  { background: #2e8b57; color: #fff; }
+.meta { background: #e8eef6; color: #0b2e59; padding: 4px 10px; font-size: 8pt; margin-bottom: 6px; }
+h3 { color: #0b2e59; font-size: 9.6pt; margin: 8px 0 3px 0; border-bottom: 1.5px solid #0b2e59; padding-bottom: 1px; }
+p { margin: 3px 0; }
+ul { margin: 2px 0 2px 16px; padding: 0; }
+li { margin: 1px 0; }
+table { border-collapse: collapse; width: 100%; margin: 3px 0; font-size: 8pt; }
+th { background: #0b2e59; color: #fff; text-align: left; padding: 2px 5px; }
+td { border-bottom: 1px solid #d5deea; padding: 2px 5px; }
+tr:last-child td { font-weight: bold; background: #e8eef6; }
+.src { margin-top: 6px; font-size: 6.8pt; color: #555; border-top: 1px solid #ccc; padding-top: 3px; }

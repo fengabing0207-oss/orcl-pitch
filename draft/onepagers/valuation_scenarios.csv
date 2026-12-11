@@ -1,0 +1,17 @@
+ticker,scenario,FY28_EPS,PE_end2027,value,12m_total_return,reason
+HUM,Bear,22.0,11.0,242.0,-0.4226,MA margin stuck ~1.5%: policy cut or Stars bonus mostly reinvested in benefits
+HUM,Base,32.0,15.0,480.0,0.1371,MA margin ~2.5% (partial Stars pass-through); 15x = managed-care norm
+HUM,Bull,38.0,16.0,608.0,0.4381,company path to >=3% MA margin; ~= public FY28 consensus $37.8
+HUM,Prob-weighted,,,452.5,0.0724,bull +43% / bear -43%
+GILD,Bear,8.5,13.0,110.5,-0.3283,IRA spillover > $1.5B; Yeztugo stalls; M&A dilutes
+GILD,Base,10.0,16.0,160.0,-0.0361,FY27 consensus ~$9.6 plus modest FY28 growth (company guides EPS up in 2028)
+GILD,Bull,11.0,18.0,198.0,0.1883,prevention franchise compounds; Yeztugo well above $2B
+GILD,Prob-weighted,,,157.12,-0.053,bull +17% / bear -35%
+CSX,Bear,2.0,16.0,32.0,-0.3255,fuel-surcharge tailwind reverses; volumes flat
+CSX,Base,2.45,19.0,46.55,-0.0236,FY27 consensus ~$2.25 (+9% into FY28); rail sector ~17-19x
+CSX,Bull,2.8,22.0,61.6,0.2885,best-in-class margin reached plus deal optionality
+CSX,Prob-weighted,,,46.67,-0.0211,bull +28% / bear -34%
+FTNT,Bear,3.5,28.0,98.0,-0.4282,"refresh hangover: 2027 low-end cohort, pricing tailwind fades"
+FTNT,Base,4.1,35.0,143.5,-0.1627,~7%/yr EPS growth from FY26 guide $3.56; 35x quality security software
+FTNT,Bull,4.6,42.0,193.2,0.1273,AI data-center / SASE re-accelerate billings
+FTNT,Prob-weighted,,,144.55,-0.1566,bull +13% / bear -43%
