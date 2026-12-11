@@ -95,8 +95,8 @@ def split_factor_after(splits, as_of):
 # 2. Turn XBRL facts into point-in-time TTM series
 # ---------------------------------------------------------------------------
 def pick_entries(item_list, want_unit_prefix):
-    """Merge entries across alternative tags (earlier tag in the list wins for the
-    same period). Keep only the unit we want. Returns list of dicts."""
+    """Merge entries across alternative tags; for the same period the earliest
+    filing wins. Keep only the unit we want. Returns list of dicts."""
     chosen = {}
     for block in item_list:
         unit = block["unit"]
@@ -106,8 +106,10 @@ def pick_entries(item_list, want_unit_prefix):
             key = (e.get("start", ""), e["end"])
             filed = e["filed"]
             if key in chosen:
-                # keep the first tag's value; but if same tag, keep EARLIEST filing
-                if chosen[key]["tag"] == block["tag"] and filed < chosen[key]["filed"]:
+                # Point-in-time rule: for the same period keep the EARLIEST filing,
+                # whichever tag it used (companies switch tags, e.g. ASC 606 in 2018,
+                # and later filings re-tag old periods as comparatives).
+                if filed < chosen[key]["filed"]:
                     chosen[key] = {"start": e.get("start"), "end": e["end"], "val": e["val"],
                                    "filed": filed, "tag": block["tag"]}
                 continue

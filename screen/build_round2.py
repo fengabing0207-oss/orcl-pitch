@@ -1,6 +1,13 @@
 # -*- coding: utf-8 -*-
 """
-Round 2: survivorship-reduced universe + pre-registered factors (see plan/round2_preregistration.md).
+Round 2.1: proxy point-in-time universe + pre-registered factors (see plan/round2_preregistration.md).
+Changes vs Round 2 after GPT review (issue #1) and Claude's own bug find:
+  - portfolios and benchmark are formed from information known at the rebalance date;
+    a held name with no next-month price earns 0% (assumption, coverage reported)
+  - SEC data must be filed at least 1 day before the month-end used
+  - missing capex / SBC is treated as MISSING (no zero-fill); universe membership
+    depends on market cap only, factor values may be missing
+  - the 2020-2026 split is a time-split robustness check, not a blind out-of-sample test
 
 Universe each month = the 100 largest (by market cap) among
     current members (Nov-2026)  +  former members removed 2012-2026 that still trade.
@@ -93,17 +100,11 @@ def owner_fcf_series(series):
                 sbc = (v2, f2)
         if rev is None or rev[0] <= 0:
             continue
-        filed = ocf_filed
-        capex_val = 0.0
-        sbc_val = 0.0
-        if capex:
-            capex_val = capex[0]
-            filed = max(filed, capex[1])
-        if sbc:
-            sbc_val = sbc[0]
-            filed = max(filed, sbc[1])
-        filed = max(filed, rev[1])
-        out.append((end, ocf_val - capex_val - sbc_val, rev[0], filed))
+        # Missing capex or SBC is NOT zero: skip the point instead of filling 0
+        if capex is None or sbc is None:
+            continue
+        filed = max(ocf_filed, capex[1], sbc[1], rev[1])
+        out.append((end, ocf_val - capex[0] - sbc[0], rev[0], filed))
     return out
 
 
@@ -130,61 +131,63 @@ for sym in all_symbols:
 
 
 def metrics(sym, month):
-    """All raw inputs for one stock at one month-end, using only filed data."""
+    """Raw inputs for one stock at one month-end. Market cap is required (universe
+    membership); every factor input may be None. SEC data must be filed at least one
+    day before the month-end (we have no reliable intraday acceptance time)."""
     if sym not in symbol_data or month not in prices[sym]:
         return None
     as_of = month_end(month) if month != current_month else date.today()
+    info_cutoff = as_of - timedelta(days=1)
     d = symbol_data[sym]
-    known = [x for x in d["ofcf"] if x[3] <= as_of]
-    if not known:
-        return None
-    latest = max(known, key=lambda x: x[0])
-    end, ofcf, rev, filed = latest
-    if (as_of - end).days > 270:                     # stale data: skip
-        return None
-    sh = latest_as_of(d["shares"], as_of)
-    if sh is None:
+
+    sh = latest_as_of(d["shares"], info_cutoff)
+    if sh is None or (info_cutoff - sh[0]).days > 270:
         return None
     close = prices[sym][month][0]
     mcap = sh[1] * split_factor_after(splits[sym], sh[0]) * close
     if mcap <= 0:
         return None
+    rec = {"mcap": mcap, "ngap": None, "g_imp": None, "rev_cagr": None,
+           "facc_growth": None, "facc_margin": None, "norm_ofcf": None,
+           "ofcf": None, "rev": None, "data_end": None}
 
-    # Normalised owner-FCF margin: median over the last 5 years (need >= 12 quarter-ends = 3 years)
-    window = [x for x in known if (end - x[0]).days <= 5 * 365 + 30]
-    norm_ofcf = None
-    if len(window) >= 12:
-        margins = [x[1] / x[2] for x in window]
-        norm_ofcf = statistics.median(margins) * rev
+    # Revenue-based items (need only revenue)
+    rev_latest = latest_as_of(d["revenue"], info_cutoff)
+    if rev_latest and (info_cutoff - rev_latest[0]).days <= 270 and rev_latest[1] > 0:
+        r_end, rev, _ = rev_latest
+        rec["rev"] = rev
+        for years in (5, 3):
+            old = value_near(d["revenue"], r_end - timedelta(days=int(365.25 * years)), info_cutoff, 45)
+            if old and old[1] > 0:
+                rec["rev_cagr"] = (rev / old[1]) ** (1 / years) - 1
+                break
+        rev_1y = value_near(d["revenue"], r_end - timedelta(days=365), info_cutoff, 45)
+        rev_2y = value_near(d["revenue"], r_end - timedelta(days=730), info_cutoff, 45)
+        if rev_1y and rev_2y and rev_1y[1] > 0 and rev_2y[1] > 0:
+            rec["facc_growth"] = (rev / rev_1y[1] - 1) - (rev_1y[1] / rev_2y[1] - 1)
 
-    # Revenue growth: 5-year CAGR, else 3-year
-    rev_cagr = None
-    for years in (5, 3):
-        old = value_near(d["revenue"], end - timedelta(days=int(365.25 * years)), as_of, 45)
-        if old and old[1] > 0:
-            rev_cagr = (rev / old[1]) ** (1 / years) - 1
-            break
+    # Owner-FCF items (need OCF, capex, SBC and revenue for the same period)
+    known = [x for x in d["ofcf"] if x[3] <= info_cutoff]
+    if known:
+        latest = max(known, key=lambda x: x[0])
+        end, ofcf, rev_f, filed = latest
+        if (info_cutoff - end).days <= 270:
+            rec["ofcf"] = ofcf
+            rec["data_end"] = end.isoformat()
+            window = [x for x in known if (end - x[0]).days <= 5 * 365 + 30]
+            if len(window) >= 12:
+                margins = [x[1] / x[2] for x in window]
+                rec["norm_ofcf"] = statistics.median(margins) * rev_f
+            prior = [x for x in known if abs((x[0] - (end - timedelta(days=365))).days) <= 45]
+            if prior:
+                p = max(prior, key=lambda x: x[0])
+                rec["facc_margin"] = ofcf / rev_f - p[1] / p[2]
 
-    # Fundamental acceleration: change in y/y revenue growth and in owner-FCF margin
-    facc_growth = None
-    facc_margin = None
-    rev_1y = value_near(d["revenue"], end - timedelta(days=365), as_of, 45)
-    rev_2y = value_near(d["revenue"], end - timedelta(days=730), as_of, 45)
-    if rev_1y and rev_2y and rev_1y[1] > 0 and rev_2y[1] > 0:
-        facc_growth = (rev / rev_1y[1] - 1) - (rev_1y[1] / rev_2y[1] - 1)
-    prior = [x for x in known if abs((x[0] - (end - timedelta(days=365))).days) <= 45]
-    if prior:
-        p = max(prior, key=lambda x: x[0])
-        facc_margin = ofcf / rev - p[1] / p[2]
-
-    g_imp = implied_growth(norm_ofcf, mcap) if norm_ofcf is not None else None
-    ngap = None
-    if g_imp is not None and rev_cagr is not None:
-        ngap = max(-0.5, min(0.5, rev_cagr)) - g_imp
-
-    return {"mcap": mcap, "ngap": ngap, "g_imp": g_imp, "rev_cagr": rev_cagr,
-            "facc_growth": facc_growth, "facc_margin": facc_margin,
-            "norm_ofcf": norm_ofcf, "ofcf": ofcf, "rev": rev, "data_end": end.isoformat()}
+    if rec["norm_ofcf"] is not None:
+        rec["g_imp"] = implied_growth(rec["norm_ofcf"], mcap)
+    if rec["g_imp"] is not None and rec["rev_cagr"] is not None:
+        rec["ngap"] = max(-0.5, min(0.5, rec["rev_cagr"])) - rec["g_imp"]
+    return rec
 
 
 def momentum(sym, month):
@@ -270,30 +273,61 @@ def next_return(sym, month):
 
 
 FACTORS = ["ngap", "facc", "mom", "qm"]
+# Exploratory side-by-side requested in review (NOT part of the pre-registered verdict)
+COMBOS = {"mom+facc": ["mom", "facc"], "mom+ngap": ["mom", "ngap"]}
+
+
+def held_return(sym, month):
+    """Next-month return for a name chosen at 'month'. If no next-month price exists
+    (delisted / acquired / data gap) the position earns 0%: a stated assumption."""
+    r = next_return(sym, month)
+    return (r, True) if r is not None else (0.0, False)
+
+
 rows = []
-prev = {f: set() for f in FACTORS}
+prev = {f: set() for f in list(FACTORS) + list(COMBOS)}
 for month in sorted(scores_by_month):
     if month > add_months(last_full, -1):
         continue
     sc = scores_by_month[month]
-    rets = {}
-    for sym in universe_by_month[month]:
-        r = next_return(sym, month)
-        if r is not None:
-            rets[sym] = r
-    ew = sum(rets.values()) / len(rets)
-    row = {"month": month, "n_universe": len(rets), "ew": ew, "qqq": next_return("QQQ", month)}
-    former_count = 0
-    for s in universe_by_month[month]:
-        if s in former_members:
-            former_count += 1
-    row["n_former_in_universe"] = former_count
-    for factor in FACTORS:
-        scored = [s for s in rets if sc[s][factor] is not None]
-        scored.sort(key=lambda s: sc[s][factor], reverse=True)
+    universe = universe_by_month[month]
+
+    # Benchmark: every universe name, equal weight, decided at the rebalance date
+    total = 0.0
+    priced = 0
+    for sym in universe:
+        r, ok = held_return(sym, month)
+        total += r
+        if ok:
+            priced += 1
+    ew = total / len(universe)
+    row = {"month": month, "n_universe": len(universe), "n_priced_next": priced,
+           "ew": ew, "qqq": next_return("QQQ", month)}
+    row["n_former_in_universe"] = sum(1 for s2 in universe if s2 in former_members)
+    row["n_with_owner_fcf"] = sum(1 for s2 in universe if raw_by_month[month][s2]["ofcf"] is not None)
+
+    # Combined scores for the exploratory combos
+    combo_scores = {}
+    for name, parts in COMBOS.items():
+        combo_scores[name] = {}
+        for s2 in universe:
+            vals = [sc[s2][p] for p in parts if sc[s2][p] is not None]
+            combo_scores[name][s2] = sum(vals) / len(vals) if len(vals) == len(parts) else None
+
+    for factor in list(FACTORS) + list(COMBOS):
+        if factor in FACTORS:
+            score_of = {s2: sc[s2][factor] for s2 in universe}
+        else:
+            score_of = combo_scores[factor]
+        scored = [s2 for s2 in universe if score_of[s2] is not None]
+        scored.sort(key=lambda s2: score_of[s2], reverse=True)
         k = max(1, len(scored) // 5)
         top = scored[:k]
-        top_ret = sum(rets[s] for s in top) / k
+        top_ret = 0.0
+        for s2 in top:
+            r, ok = held_return(s2, month)
+            top_ret += r
+        top_ret = top_ret / k
         changed = len(set(top) - prev[factor]) / k if prev[factor] else 1.0
         prev[factor] = set(top)
         row[f"{factor}_top"] = top_ret - 2 * changed * COST_BP / 10000
@@ -323,7 +357,7 @@ def cagr(returns):
 
 summary_rows = []
 verdicts = {}
-for factor in FACTORS:
+for factor in list(FACTORS) + list(COMBOS):
     line = {"factor": factor}
     for label, cond in [("dev", lambda m: m <= DEV_END), ("test", lambda m: m > DEV_END), ("full", lambda m: True)]:
         sub = [r for r in rows if cond(r["month"])]
@@ -335,7 +369,10 @@ for factor in FACTORS:
         line[f"{label}_top_cagr"] = round(cagr([r[f"{factor}_top"] for r in sub]), 4)
         line[f"{label}_ew_cagr"] = round(cagr([r["ew"] for r in sub]), 4)
     supported = line["dev_excess_ann"] > 0 and line["test_excess_ann"] > 0 and line["full_t"] > 1.5
-    line["supported"] = "YES" if supported else "no"
+    if factor in COMBOS:
+        line["supported"] = "exploratory (not pre-registered)"
+    else:
+        line["supported"] = "YES" if supported else "no"
     verdicts[factor] = supported
     summary_rows.append(line)
 
@@ -354,6 +391,10 @@ with open(os.path.join(OUT, "universe_diagnostics.csv"), "w", newline="") as out
     writer.writerow(["EW universe CAGR", round(cagr([r["ew"] for r in rows]), 4)])
     writer.writerow(["QQQ CAGR same months", round(cagr([r["qqq"] for r in qqq_rows]), 4)])
     writer.writerow(["avg former members in universe", round(sum(r["n_former_in_universe"] for r in rows) / len(rows), 1)])
+    writer.writerow(["avg universe size", round(sum(r["n_universe"] for r in rows) / len(rows), 1)])
+    writer.writerow(["avg share with owner FCF available", round(sum(r["n_with_owner_fcf"] / r["n_universe"] for r in rows) / len(rows), 3)])
+    writer.writerow(["avg share with next-month price", round(sum(r["n_priced_next"] / r["n_universe"] for r in rows) / len(rows), 4)])
+    writer.writerow(["min universe size", min(r["n_universe"] for r in rows)])
     writer.writerow(["excluded symbols", "; ".join(f"{k}: {v}" for k, v in excluded.items())])
 
 # ---------------------------------------------------------------------------
@@ -376,7 +417,7 @@ for month in sorted(scores_by_month):
     for s in universe_by_month[month]:
         r = fwd12(s, month)
         if r is not None:
-            fwd[s] = r
+            fwd[s] = r          # names without a 12m-forward price are excluded here (coverage in diagnostics)
     if not fwd:
         continue
     avg = sum(fwd.values()) / len(fwd)
@@ -440,7 +481,7 @@ for group, source in [("index", raw_now), ("outside", outside_raw)]:
             "symbol": sym, "group": tag, "qm": qm, "ngap_pct": s_ngap, "facc_pct": s_facc,
             "mom_pct": s_mom, "rev_cagr": r["rev_cagr"], "implied_growth": r["g_imp"],
             "ngap_raw": r["ngap"], "facc_growth": r["facc_growth"], "facc_margin": r["facc_margin"],
-            "mom_raw": r["mom"], "mcap_B": r["mcap"] / 1e9, "owner_fcf_B": r["ofcf"] / 1e9,
+            "mom_raw": r["mom"], "mcap_B": r["mcap"] / 1e9, "owner_fcf_B": (r["ofcf"] / 1e9) if r["ofcf"] is not None else None,
             "norm_owner_fcf_B": (r["norm_ofcf"] / 1e9) if r["norm_ofcf"] is not None else None,
             "data_end": r["data_end"],
         })

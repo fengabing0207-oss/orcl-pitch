@@ -1,6 +1,10 @@
 item,value
-months,149
-EW universe CAGR,0.201
-QQQ CAGR same months,0.1952
-avg former members in universe,26.8
+months,166
+EW universe CAGR,0.1994
+QQQ CAGR same months,0.1894
+avg former members in universe,30.1
+avg universe size,99.8
+avg share with owner FCF available,0.845
+avg share with next-month price,1.0
+min universe size,94
 excluded symbols,ASML: non-USD reporter; CCEP: non-USD reporter; FER: non-USD reporter; SPCX: no SEC data

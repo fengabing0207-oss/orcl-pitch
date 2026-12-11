@@ -251,10 +251,13 @@ common = [
     ("int_rate", "Interest rate on net debt", 0.055, FMT_PCT, "Bonds yielding 7-8% (Reuters Aug-2026) on new issues; blended book coupon lower."),
     ("dep_rate", "Depreciation = opening PP&E x rate", 0.10, FMT_PCT,
      "Blend of 6-yr GPUs, 30-yr buildings and undepreciated construction-in-progress. Key uncertainty."),
-    ("ppe_fy26", "PP&E net, 5/31/2026 (derived)", 127.6, FMT_B,
-     "Derived: 8/31/2026 PP&E 153.6 (10-Q) - Q1 capex 28.5 + ~2.5 Q1 depreciation. Replace with 10-K figure."),
-    ("nd_fy26", "Net debt, 5/31/2026 (derived, ex-leases)", 101.7, FMT_B,
-     "Derived: 8/31 net debt 88.2 + Q1 equity 19.9 - Q1 FCF burn 5.0 - dividends 1.4 (approx). Replace with 10-K figure."),
+    ("ppe_fy26", "PP&E net, 5/31/2026 (FY26 10-K)", 99.957, FMT_B,
+     "FY26 10-K: net PP&E $99.957B, of which construction in progress $39.973B (not yet depreciated) and ~$7.5B finance-lease ROU. "
+     "Depreciation = opening PP&E x rate therefore OVERSTATES FY27 D&A base composition; bridge not yet built (open item). "
+     "Replaced the earlier $127.6B estimate after GPT review (issue #1); verified via SEC XBRL."),
+    ("nd_fy26", "Net debt, 5/31/2026 (FY26 10-K, ex-leases)", 97.647, FMT_B,
+     "Notes current $7.199B + non-current $122.342B - cash $31.289B - marketable securities $0.605B (FY26 10-K). "
+     "Simple reported-borrowings definition, not the rating-agency definition. Replaced earlier $101.7B estimate."),
     ("sbc_g", "SBC growth per year", 0.05, FMT_PCT, "FY24-FY26 SBC 4.0 -> 4.8."),
     ("dil", "Net share dilution per year (no buybacks)", 0.01, FMT_PCT, "Buybacks effectively paused while capex peaks."),
     ("sh_fy27", "FY27 average diluted shares (B)", 3.08, FMT_SH, "~2.91B FY26 + 141M ATM (Q1) + ~86M Nov-2026 (part-year)."),
@@ -549,8 +552,10 @@ for col_letter in "BCDEFG":
     rp.column_dimensions[col_letter].width = 12
 rp.column_dimensions["H"].width = 60
 put(rp, "A1", "How much of future revenue the Aug-2026 backlog already covers ($B per year)", font=TITLE)
-put(rp, "A2", "Windows are 12 months from Sep-2026; mapped to the nearest fiscal year (FY27 ~ Sep26-Aug27 etc.). Approximate by design.", font=NOTE)
-header_row(rp, 4, ["Item", "FY27E", "FY28E", "FY29E", "FY30E", "FY31E", "", "Note"])
+put(rp, "A2", "Columns are ROLLING 12-month windows starting 2026-09-01 (10-Q schedule), NOT fiscal years: "
+             "window 1 = Sep-26..Aug-27 = FY27 Q2-Q4 + FY28 Q1. Rows below compare them with the NEAREST fiscal year only "
+             "as a rough indication; RPO converts to revenue, not necessarily to cash in the same period.", font=NOTE)
+header_row(rp, 4, ["Item", "Sep26-Aug27", "Sep27-Aug28", "Sep28-Aug29", "Sep29-Aug30", "Sep30-Aug31", "", "Note"])
 RP_COL = {"FY27E": "B", "FY28E": "C", "FY29E": "D", "FY30E": "E", "FY31E": "F"}
 # Row 5: revenue per year from existing RPO (even spread inside each bucket)
 put(rp, "A5", "Revenue per year from Aug-2026 RPO (even spread inside 10-Q buckets)", font=BOLD)
@@ -568,7 +573,7 @@ put(rp, "H6", "Assumes OpenAI's share is spread like the rest of the book. Not d
 rrow = 8
 RPO_GAP_ROW = {}
 for s in SCEN:
-    put(rp, f"A{rrow}", f"{s}: total revenue (Model)", font=BOLD)
+    put(rp, f"A{rrow}", f"{s}: total revenue, nearest fiscal year (Model) - rough match only", font=BOLD)
     for y in PROJ:
         put(rp, f"{RP_COL[y]}{rrow}", f"=Model!{YCOL[y]}{ROW[(s,'tot_rev')]}", font=GREEN, fmt=FMT_B)
     put(rp, f"A{rrow+1}", f"{s}: revenue NOT covered by Aug-2026 RPO")

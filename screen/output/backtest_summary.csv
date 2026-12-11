@@ -1,9 +1,9 @@
 portfolio,CAGR,vol,excess vs EW (ann.),info ratio,t-stat excess,notes
-Equal-weight universe,0.2622,0.1711,,,,
+Equal-weight universe,0.2604,0.1704,,,,
 QQQ,0.1894,0.1775,,,,
-Top quintile: composite,0.2228,0.1769,-0.0313,-0.437,-1.63,IC -0.0066 (t -0.54); turnover 0.18
-Top quintile: gap,0.2349,0.1925,-0.0185,-0.216,-0.81,IC -0.0096 (t -0.76); turnover 0.10
-Top quintile: qual,0.2518,0.1592,-0.0104,-0.105,-0.39,IC -0.0087 (t -0.62); turnover 0.10
-Top quintile: mom,0.3612,0.2791,0.1000,0.551,2.05,IC 0.0080 (t 0.44); turnover 0.22
+Top quintile: composite,0.2238,0.1801,-0.0284,-0.403,-1.50,IC -0.0072 (t -0.61); turnover 0.18
+Top quintile: gap,0.2466,0.1968,-0.0065,-0.075,-0.28,IC -0.0079 (t -0.64); turnover 0.10
+Top quintile: qual,0.2328,0.1590,-0.0244,-0.258,-0.96,IC -0.0156 (t -1.14); turnover 0.10
+Top quintile: mom,0.3503,0.2762,0.0925,0.513,1.91,IC 0.0074 (t 0.41); turnover 0.23
 
 "Period 2013-01 to 2026-10, 166 months; costs 10bp one-way; survivorship bias: today's constituents."
